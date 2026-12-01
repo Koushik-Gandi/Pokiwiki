@@ -14,6 +14,7 @@ export class PokedexComponent implements OnInit {
   allPokemonEntries: WritableSignal<Pokemon[]> = signal([]);
   allPokemonByGeneration: WritableSignal<{ generation: string; pokemons: Pokemon[] }[]> = signal([]);
   selectedPokemon: WritableSignal<PokemonDetail | null> = signal(null);
+  detailPokemon: WritableSignal<Pokemon | null> = signal(null);
   gridClass: WritableSignal<string> = signal('three-columns');
   readonly generations: string[] = ['Gen1', 'Gen2', 'Gen3', 'Gen4', 'Gen5', 'Gen6', 'Gen7', 'Gen8', 'Gen9'];
   selectedGeneration: WritableSignal<string> = signal('Gen1');
@@ -21,7 +22,10 @@ export class PokedexComponent implements OnInit {
   generationPage: WritableSignal<number> = signal(0);
   searchQuery: WritableSignal<string> = signal('');
   showScrollToTop: WritableSignal<boolean> = signal(false);
+  isLoadingPokemon: WritableSignal<boolean> = signal(false);
+  pokemonLoadError: WritableSignal<string | null> = signal(null);
   isLoadingDetails: WritableSignal<boolean> = signal(false);
+  detailLoadError: WritableSignal<string | null> = signal(null);
 
   readonly isSearching: Signal<boolean> = computed(() => this.searchQuery().trim().length > 0);
   readonly filteredPokemons: Signal<Pokemon[]> = computed(() => {
@@ -56,6 +60,8 @@ export class PokedexComponent implements OnInit {
   }
 
   fetchPokemonData(): void {
+    this.isLoadingPokemon.set(true);
+    this.pokemonLoadError.set(null);
     this.pokedexService.fetchLocalPokemonList().subscribe({
       next: (data) => {
         const generationsData = data.PokemonList.Generations;
@@ -67,18 +73,25 @@ export class PokedexComponent implements OnInit {
         this.allPokemonEntries.set(generationGroups.reduce((all, group) => all.concat(group.pokemons), [] as Pokemon[]));
         const selectedGroup = generationGroups.find(group => group.generation === this.selectedGeneration());
         this.pokemons.set(selectedGroup ? selectedGroup.pokemons : []);
+        this.isLoadingPokemon.set(false);
       },
       error: (error) => {
+        this.isLoadingPokemon.set(false);
+        this.pokemonLoadError.set('Unable to load Pokémon data. Please try again.');
         console.error('Error fetching Pokémon data:', error);
       }
     });
   }
 
   formatIndex(index: number): string {
-    return `#${index.toString().padStart(4, '0')}`;
+    const value = index.toString();
+    return `#${'0000'.slice(value.length)}${value}`;
   }
 
   showMoreInfo(pokemon: Pokemon): void {
+    this.selectedPokemon.set(null);
+    this.detailPokemon.set(pokemon);
+    this.detailLoadError.set(null);
     this.isLoadingDetails.set(true);
     this.pokedexService.fetchByID(pokemon.index).subscribe({
       next: (result) => {
@@ -87,18 +100,29 @@ export class PokedexComponent implements OnInit {
           this.selectedPokemon.set(new PokemonDetail(result));
         } else {
           console.warn(`Pokémon with ID ${pokemon.index} was not found.`);
-          this.selectedPokemon.set(null);
+          this.detailLoadError.set(`Details for ${pokemon.name} could not be found.`);
         }
       },
       error: (error) => {
         this.isLoadingDetails.set(false);
+        this.detailLoadError.set(`Unable to load details for ${pokemon.name}. Please try again.`);
         console.error('Error fetching Pokémon details:', error);
       }
     });
   }
 
+  retryDetails(): void {
+    const pokemon = this.detailPokemon();
+    if (pokemon) {
+      this.showMoreInfo(pokemon);
+    }
+  }
+
   closeInfo(): void {
     this.selectedPokemon.set(null);
+    this.detailPokemon.set(null);
+    this.detailLoadError.set(null);
+    this.isLoadingDetails.set(false);
   }
 
   updateGridColumns(event: Event): void {

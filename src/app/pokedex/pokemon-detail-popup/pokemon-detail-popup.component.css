@@ -11,10 +11,60 @@
 
 .detail-modal {
   width: min(900px, 100%);
+  max-height: calc(100vh - 48px);
   background: #fff;
   border-radius: 24px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
-  overflow: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.detail-backdrop-enter {
+  animation: detail-backdrop-in 180ms ease-out both;
+}
+
+.detail-backdrop-leave {
+  animation: detail-backdrop-out 150ms ease-in both;
+}
+
+.detail-modal-enter {
+  animation: detail-modal-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.detail-modal-leave {
+  animation: detail-modal-out 150ms ease-in both;
+}
+
+@keyframes detail-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes detail-backdrop-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes detail-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes detail-modal-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
 }
 
 .detail-modal-header {
@@ -53,6 +103,12 @@
   cursor: pointer;
   font-weight: 700;
   align-self: start;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.close-detail-btn:hover {
+  transform: translateY(-2px);
+  background: #f5bd00;
 }
 
 .detail-modal-body {
@@ -125,5 +181,16 @@
 @media (max-width: 900px) {
   .detail-modal-body {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .detail-backdrop-enter,
+  .detail-backdrop-leave,
+  .detail-modal-enter,
+  .detail-modal-leave,
+  .close-detail-btn {
+    animation-duration: 1ms;
+    transition-duration: 1ms;
   }
 }

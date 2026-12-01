@@ -7,6 +7,146 @@
   padding: 32px 24px 0 24px;
 }
 
+.loading-state {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 32px 16px;
+  color: #3b4cca;
+  text-align: center;
+  font-weight: 600;
+}
+
+.loading-state p {
+  margin: 0;
+}
+
+.loading-spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #dfe4ff;
+  border-top-color: #3b4cca;
+  border-radius: 50%;
+  animation: loading-spin 0.8s linear infinite;
+}
+
+.loading-error {
+  color: #8c2525;
+}
+
+.loading-retry-btn,
+.loading-close-btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.loading-retry-btn {
+  background: #3b4cca;
+  color: #fff;
+}
+
+.loading-close-btn {
+  background: #e8eaf2;
+  color: #333;
+}
+
+.detail-loading-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: rgba(12, 22, 45, 0.5);
+}
+
+.detail-loading-dialog {
+  width: min(440px, 100%);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.detail-backdrop-enter {
+  animation: detail-backdrop-in 180ms ease-out both;
+}
+
+.detail-backdrop-leave {
+  animation: detail-backdrop-out 150ms ease-in both;
+}
+
+.detail-modal-enter {
+  animation: detail-modal-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.detail-modal-leave {
+  animation: detail-modal-out 150ms ease-in both;
+}
+
+.detail-loading-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+@keyframes loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes detail-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes detail-backdrop-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes detail-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes detail-modal-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner {
+    animation: none;
+  }
+
+  .detail-backdrop-enter,
+  .detail-backdrop-leave,
+  .detail-modal-enter,
+  .detail-modal-leave {
+    animation-duration: 1ms;
+  }
+}
+
 .control-row {
   display: flex;
   flex-wrap: wrap;
@@ -337,6 +477,27 @@
   transition: transform 0.18s, box-shadow 0.18s;
   position: relative;
   min-height: 180px;
+  animation: card-enter 320ms ease-out both;
+}
+
+.pokedex-card:nth-child(2) { animation-delay: 35ms; }
+.pokedex-card:nth-child(3) { animation-delay: 70ms; }
+.pokedex-card:nth-child(4) { animation-delay: 105ms; }
+
+.pokedex-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(59, 76, 202, 0.2);
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 .card-left {
   grid-column: 1 / -1;
@@ -442,5 +603,12 @@
   .card-left img {
     width: 70px;
     height: 70px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pokedex-card {
+    animation: none;
+    transition: none;
   }
 }
