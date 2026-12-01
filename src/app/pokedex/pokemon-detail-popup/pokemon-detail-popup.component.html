@@ -15,7 +15,7 @@
       </div>
       <div class="detail-modal-body">
         <div class="detail-image">
-          <img [src]="'assets/pokemonImages/' + pokemonDetail?.index + '.png'" [alt]="pokemonDetail?.name" />
+          <img [src]="'assets/pokemonImages/' + pokemonDetail?.index + '.png'" [alt]="pokemonDetail?.name" width="260" height="260" decoding="async" />
         </div>
         <div class="detail-properties">
           <p><strong>Evolution:</strong> {{ pokemonDetail?.evolution }}</p>

@@ -46,7 +46,7 @@
         @for (pokemon of pokemons(); track pokemon; let i = $index) {
           <div class="pokedex-card">
             <div class="card-left">
-              <img [src]="'assets/pokemonImages/' + pokemon.index + '.png'" alt="{{pokemon.name}}" />
+              <img [src]="'assets/pokemonImages/' + pokemon.index + '.png'" alt="{{pokemon.name}}" width="90" height="90" loading="lazy" decoding="async" />
               <h4>{{formatIndex(pokemon.index)}}</h4>
             </div>
             <div class="card-summary">
@@ -71,7 +71,7 @@
         @for (pokemon of filteredPokemons(); track pokemon; let i = $index) {
           <div class="pokedex-card">
             <div class="card-left">
-              <img [src]="'assets/pokemonImages/' + pokemon.index + '.png'" alt="{{pokemon.name}}" />
+              <img [src]="'assets/pokemonImages/' + pokemon.index + '.png'" alt="{{pokemon.name}}" width="90" height="90" loading="lazy" decoding="async" />
               <h4>{{formatIndex(pokemon.index)}}</h4>
             </div>
             <div class="card-summary">
