@@ -1,3 +1,12 @@
+export interface PokemonBaseStats {
+  HP: number;
+  Attack: number;
+  Defense: number;
+  'Sp. Attack': number;
+  'Sp. Defense': number;
+  Speed: number;
+}
+
 export class Pokemon {
   index!: number;
   name!: string;
@@ -6,7 +15,7 @@ export class Pokemon {
   evolution!: string;
   description!: string;
   abilities?: string[];
-  baseStats?: { [key: string]: number };
+  baseStats?: PokemonBaseStats;
   imagePath!: string;
 }
 

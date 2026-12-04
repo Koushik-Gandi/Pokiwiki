@@ -1,4 +1,4 @@
-import { Pokemon } from './pokemon.model';
+import { Pokemon, PokemonBaseStats } from './pokemon.model';
 
 export class PokemonDetail {
   index: number;
@@ -7,7 +7,7 @@ export class PokemonDetail {
   evolution: string;
   description: string;
   abilities?: string[];
-  baseStats?: { [key: string]: number };
+  baseStats?: PokemonBaseStats;
   imagePath: string;
 
   constructor(pokemon: Pokemon) {
