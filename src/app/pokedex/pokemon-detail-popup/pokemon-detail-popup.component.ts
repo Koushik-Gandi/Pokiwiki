@@ -21,6 +21,7 @@ export class PokemonDetailPopupComponent {
     if (index === undefined || index === null) {
       return '';
     }
-    return `#${index.toString().padStart(4, '0')}`;
+    const formattedIndex = index.toString();
+    return `#${formattedIndex.length >= 4 ? formattedIndex : '0000'.slice(formattedIndex.length) + formattedIndex}`;
   }
 }

@@ -17,14 +17,13 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20' # Use LTS version compatible with Angular 19
+          node-version: '20' # Angular 21 requires a supported Node.js 20 release
 
       - name: Install Dependencies
         run: npm install
 
       - name: Build
-        # Replace 'your-repo-name' with your actual repository name
-        run: npm run build -- --base-href=/Pokiwiki/
+        run: npm run build:prod
 
       - name: Deploy to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4

@@ -1,12 +1,13 @@
 export class Pokemon {
-  index: number;
-  name: string;
-  type: string[];
-  evolution: string;
-  description: string;
+  index!: number;
+  name!: string;
+  generation?: number;
+  type!: string[];
+  evolution!: string;
+  description!: string;
   abilities?: string[];
   baseStats?: { [key: string]: number };
-  imagePath: string;
+  imagePath!: string;
 }
 
 export class Generations {

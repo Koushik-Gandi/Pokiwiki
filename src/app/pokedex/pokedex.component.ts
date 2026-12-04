@@ -62,15 +62,14 @@ export class PokedexComponent implements OnInit {
   fetchPokemonData(): void {
     this.isLoadingPokemon.set(true);
     this.pokemonLoadError.set(null);
-    this.pokedexService.fetchLocalPokemonList().subscribe({
-      next: (data) => {
-        const generationsData = data.PokemonList.Generations;
-        const generationGroups = Object.keys(generationsData).map((generation) => ({
+    this.pokedexService.fetchAllPokemon().subscribe({
+      next: (pokemon) => {
+        const generationGroups = this.generations.map((generation) => ({
           generation,
-          pokemons: generationsData[generation]
+          pokemons: pokemon.filter((entry) => `Gen${entry.generation}` === generation)
         }));
         this.allPokemonByGeneration.set(generationGroups);
-        this.allPokemonEntries.set(generationGroups.reduce((all, group) => all.concat(group.pokemons), [] as Pokemon[]));
+        this.allPokemonEntries.set(pokemon);
         const selectedGroup = generationGroups.find(group => group.generation === this.selectedGeneration());
         this.pokemons.set(selectedGroup ? selectedGroup.pokemons : []);
         this.isLoadingPokemon.set(false);
