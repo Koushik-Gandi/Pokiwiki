@@ -27,13 +27,24 @@
   text-decoration: none;
   padding: 0.5rem;
   border-radius: 4px;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
   cursor: pointer;
 }
 
 .nav-links a:hover {
   background-color: #444;
   color: #fff;
+  transform: translateY(-1px);
+}
+
+.nav-links > li > a.active {
+  background-color: #ffcb05;
+  color: #333;
+}
+
+.nav-links a:focus-visible {
+  outline: 2px solid #ffcb05;
+  outline-offset: 3px;
 }
 
 .dropdown {
@@ -51,7 +62,6 @@
 }
 
 .dropdown-menu {
-  display: none;
   position: absolute;
   top: 100%;
   left: 0;
@@ -63,10 +73,19 @@
   margin: 0.5rem 0 0;
   list-style: none;
   z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 160ms ease, transform 160ms ease, visibility 0s linear 160ms;
 }
 
 .dropdown-menu.show {
-  display: block;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition-delay: 0s;
 }
 
 .dropdown-menu a {
@@ -79,4 +98,16 @@
 
 .dropdown-menu a:hover {
   background-color: #444;
+}
+
+.dropdown-menu a.active {
+  background-color: #ffcb05;
+  color: #333;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-links a,
+  .dropdown-menu {
+    transition-duration: 1ms;
+  }
 }

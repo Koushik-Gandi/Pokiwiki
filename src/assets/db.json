@@ -1,0 +1,3226 @@
+{
+  "PokemonList": {
+    "Generations": {
+      "Gen1": [
+        {
+          "index": 1,
+          "name": "Bulbasaur",
+          "type": [
+            "Grass",
+            "Poison"
+          ],
+          "description": "A strange seed was planted on its back at birth. The plant sprouts and grows with this Pok\u00e9mon.",
+          "evolution": "Bulbasaur \u2192 Ivysaur \u2192 Venusaur",
+          "abilities": [
+            "Overgrow",
+            "Chlorophyll"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 49,
+            "Defense": 49,
+            "Sp. Attack": 65,
+            "Sp. Defense": 65,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/001.png"
+        },
+        {
+          "index": 2,
+          "name": "Ivysaur",
+          "type": [
+            "Grass",
+            "Poison"
+          ],
+          "description": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+          "evolution": "Bulbasaur \u2192 Ivysaur \u2192 Venusaur",
+          "abilities": [
+            "Overgrow",
+            "Chlorophyll"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 62,
+            "Defense": 63,
+            "Sp. Attack": 80,
+            "Sp. Defense": 80,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/002.png"
+        },
+        {
+          "index": 3,
+          "name": "Venusaur",
+          "type": [
+            "Grass",
+            "Poison"
+          ],
+          "description": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+          "evolution": "Bulbasaur \u2192 Ivysaur \u2192 Venusaur",
+          "abilities": [
+            "Overgrow",
+            "Chlorophyll"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 82,
+            "Defense": 83,
+            "Sp. Attack": 100,
+            "Sp. Defense": 100,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/003.png"
+        },
+        {
+          "index": 4,
+          "name": "Charmander",
+          "type": [
+            "Fire"
+          ],
+          "description": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+          "evolution": "Charmander \u2192 Charmeleon \u2192 Charizard",
+          "abilities": [
+            "Blaze",
+            "Solar Power"
+          ],
+          "baseStats": {
+            "HP": 39,
+            "Attack": 52,
+            "Defense": 43,
+            "Sp. Attack": 60,
+            "Sp. Defense": 50,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/004.png"
+        },
+        {
+          "index": 5,
+          "name": "Charmeleon",
+          "type": [
+            "Fire"
+          ],
+          "description": "When it swings its burning tail, it elevates the temperature to unbearably high levels.",
+          "evolution": "Charmander \u2192 Charmeleon \u2192 Charizard",
+          "abilities": [
+            "Blaze",
+            "Solar Power"
+          ],
+          "baseStats": {
+            "HP": 58,
+            "Attack": 64,
+            "Defense": 58,
+            "Sp. Attack": 80,
+            "Sp. Defense": 65,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/005.png"
+        },
+        {
+          "index": 6,
+          "name": "Charizard",
+          "type": [
+            "Fire",
+            "Flying"
+          ],
+          "description": "Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.",
+          "evolution": "Charmander \u2192 Charmeleon \u2192 Charizard",
+          "abilities": [
+            "Blaze",
+            "Solar Power"
+          ],
+          "baseStats": {
+            "HP": 78,
+            "Attack": 84,
+            "Defense": 78,
+            "Sp. Attack": 109,
+            "Sp. Defense": 85,
+            "Speed": 100
+          },
+          "imagePath": "assets/pokemonImages/006.png"
+        },
+        {
+          "index": 7,
+          "name": "Squirtle",
+          "type": [
+            "Water"
+          ],
+          "description": "After birth, its back swells and hardens into a shell. Powerfully sprays foam from its mouth.",
+          "evolution": "Squirtle \u2192 Wartortle \u2192 Blastoise",
+          "abilities": [
+            "Torrent",
+            "Rain Dish"
+          ],
+          "baseStats": {
+            "HP": 44,
+            "Attack": 48,
+            "Defense": 65,
+            "Sp. Attack": 50,
+            "Sp. Defense": 64,
+            "Speed": 43
+          },
+          "imagePath": "assets/pokemonImages/007.png"
+        },
+        {
+          "index": 8,
+          "name": "Wartortle",
+          "type": [
+            "Water"
+          ],
+          "description": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+          "evolution": "Squirtle \u2192 Wartortle \u2192 Blastoise",
+          "abilities": [
+            "Torrent",
+            "Rain Dish"
+          ],
+          "baseStats": {
+            "HP": 59,
+            "Attack": 63,
+            "Defense": 80,
+            "Sp. Attack": 65,
+            "Sp. Defense": 80,
+            "Speed": 58
+          },
+          "imagePath": "assets/pokemonImages/008.png"
+        },
+        {
+          "index": 9,
+          "name": "Blastoise",
+          "type": [
+            "Water"
+          ],
+          "description": "A brutal Pok\u00e9mon with pressurized water jets on its shell. They are used for high speed tackles.",
+          "evolution": "Squirtle \u2192 Wartortle \u2192 Blastoise",
+          "abilities": [
+            "Torrent",
+            "Rain Dish"
+          ],
+          "baseStats": {
+            "HP": 79,
+            "Attack": 83,
+            "Defense": 100,
+            "Sp. Attack": 85,
+            "Sp. Defense": 105,
+            "Speed": 78
+          },
+          "imagePath": "assets/pokemonImages/009.png"
+        },
+        {
+          "index": 10,
+          "name": "Caterpie",
+          "type": [
+            "Bug"
+          ],
+          "description": "Its short feet are tipped with suction pads that enable it to tirelessly climb slopes and walls.",
+          "evolution": "Caterpie \u2192 Metapod \u2192 Butterfree",
+          "abilities": [
+            "Shield Dust",
+            "Run Away"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 30,
+            "Defense": 35,
+            "Sp. Attack": 20,
+            "Sp. Defense": 20,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/010.png"
+        },
+        {
+          "index": 11,
+          "name": "Metapod",
+          "type": [
+            "Bug"
+          ],
+          "description": "This Pok\u00e9mon is vulnerable to attack while its shell is soft, exposing its weak and tender body.",
+          "evolution": "Caterpie \u2192 Metapod \u2192 Butterfree",
+          "abilities": [
+            "Shed Skin"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 20,
+            "Defense": 55,
+            "Sp. Attack": 25,
+            "Sp. Defense": 25,
+            "Speed": 30
+          },
+          "imagePath": "assets/pokemonImages/011.png"
+        },
+        {
+          "index": 12,
+          "name": "Butterfree",
+          "type": [
+            "Bug",
+            "Flying"
+          ],
+          "description": "In battle, it flaps its wings at high speed to release highly toxic dust into the air.",
+          "evolution": "Caterpie \u2192 Metapod \u2192 Butterfree",
+          "abilities": [
+            "Compound Eyes",
+            "Tinted Lens"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 45,
+            "Defense": 50,
+            "Sp. Attack": 90,
+            "Sp. Defense": 80,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/012.png"
+        },
+        {
+          "index": 13,
+          "name": "Weedle",
+          "type": [
+            "Bug",
+            "Poison"
+          ],
+          "description": "Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",
+          "evolution": "Weedle \u2192 Kakuna \u2192 Beedrill",
+          "abilities": [
+            "Shield Dust",
+            "Run Away"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 35,
+            "Defense": 30,
+            "Sp. Attack": 20,
+            "Sp. Defense": 20,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/013.png"
+        },
+        {
+          "index": 14,
+          "name": "Kakuna",
+          "type": [
+            "Bug",
+            "Poison"
+          ],
+          "description": "Almost incapable of moving, this Pok\u00e9mon can only harden its shell to protect itself from predators.",
+          "evolution": "Weedle \u2192 Kakuna \u2192 Beedrill",
+          "abilities": [
+            "Shed Skin"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 25,
+            "Defense": 50,
+            "Sp. Attack": 25,
+            "Sp. Defense": 25,
+            "Speed": 35
+          },
+          "imagePath": "assets/pokemonImages/014.png"
+        },
+        {
+          "index": 15,
+          "name": "Beedrill",
+          "type": [
+            "Bug",
+            "Poison"
+          ],
+          "description": "It has three poisonous stingers on its forelegs and its tail. They are used to jab its enemy repeatedly.",
+          "evolution": "Weedle \u2192 Kakuna \u2192 Beedrill",
+          "abilities": [
+            "Swarm",
+            "Sniper"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 90,
+            "Defense": 40,
+            "Sp. Attack": 45,
+            "Sp. Defense": 80,
+            "Speed": 75
+          },
+          "imagePath": "assets/pokemonImages/015.png"
+        }
+      ],
+      "Gen2": [
+        {
+          "index": 152,
+          "name": "Chikorita",
+          "type": [
+            "Grass"
+          ],
+          "description": "A sweet aroma gently wafts from the leaf on its head. It is docile and loves to soak up the sun's rays.",
+          "evolution": "Chikorita \u2192 Bayleef \u2192 Meganium",
+          "abilities": [
+            "Overgrow",
+            "Leaf Guard"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 49,
+            "Defense": 65,
+            "Sp. Attack": 49,
+            "Sp. Defense": 65,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/152.png"
+        },
+        {
+          "index": 153,
+          "name": "Bayleef",
+          "type": [
+            "Grass"
+          ],
+          "description": "The scent of spices comes from the curled-up leaves on its back. It uses them to soothe others.",
+          "evolution": "Chikorita \u2192 Bayleef \u2192 Meganium",
+          "abilities": [
+            "Overgrow",
+            "Leaf Guard"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 62,
+            "Defense": 80,
+            "Sp. Attack": 63,
+            "Sp. Defense": 80,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/153.png"
+        },
+        {
+          "index": 154,
+          "name": "Meganium",
+          "type": [
+            "Grass"
+          ],
+          "description": "The aroma that rises from its petals contains a substance that calms aggressive feelings.",
+          "evolution": "Chikorita \u2192 Bayleef \u2192 Meganium",
+          "abilities": [
+            "Overgrow",
+            "Leaf Guard"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 82,
+            "Defense": 100,
+            "Sp. Attack": 83,
+            "Sp. Defense": 100,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/154.png"
+        },
+        {
+          "index": 155,
+          "name": "Cyndaquil",
+          "type": [
+            "Fire"
+          ],
+          "description": "It is timid and always curls itself up in a ball. If attacked, it flares up its back for protection.",
+          "evolution": "Cyndaquil \u2192 Quilava \u2192 Typhlosion",
+          "abilities": [
+            "Blaze",
+            "Flash Fire"
+          ],
+          "baseStats": {
+            "HP": 39,
+            "Attack": 52,
+            "Defense": 43,
+            "Sp. Attack": 60,
+            "Sp. Defense": 50,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/155.png"
+        },
+        {
+          "index": 156,
+          "name": "Quilava",
+          "type": [
+            "Fire"
+          ],
+          "description": "Its body temperature rises as it becomes excited. It extinguishes its flames when it sleeps.",
+          "evolution": "Cyndaquil \u2192 Quilava \u2192 Typhlosion",
+          "abilities": [
+            "Blaze",
+            "Flash Fire"
+          ],
+          "baseStats": {
+            "HP": 58,
+            "Attack": 64,
+            "Defense": 58,
+            "Sp. Attack": 80,
+            "Sp. Defense": 65,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/156.png"
+        },
+        {
+          "index": 157,
+          "name": "Typhlosion",
+          "type": [
+            "Fire"
+          ],
+          "description": "It can hide behind a shimmering heat haze that it creates using its intense flames.",
+          "evolution": "Cyndaquil \u2192 Quilava \u2192 Typhlosion",
+          "abilities": [
+            "Blaze",
+            "Flash Fire"
+          ],
+          "baseStats": {
+            "HP": 78,
+            "Attack": 84,
+            "Defense": 78,
+            "Sp. Attack": 109,
+            "Sp. Defense": 85,
+            "Speed": 100
+          },
+          "imagePath": "assets/pokemonImages/157.png"
+        },
+        {
+          "index": 158,
+          "name": "Totodile",
+          "type": [
+            "Water"
+          ],
+          "description": "It has the habit of biting anything with its developed jaws. Even its Trainer needs to be careful.",
+          "evolution": "Totodile \u2192 Croconaw \u2192 Feraligatr",
+          "abilities": [
+            "Torrent",
+            "Sheer Force"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 65,
+            "Defense": 50,
+            "Sp. Attack": 44,
+            "Sp. Defense": 50,
+            "Speed": 55
+          },
+          "imagePath": "assets/pokemonImages/158.png"
+        },
+        {
+          "index": 159,
+          "name": "Croconaw",
+          "type": [
+            "Water"
+          ],
+          "description": "Once it bites down, it won't let go until it loses its fangs. New fangs quickly grow into place.",
+          "evolution": "Totodile \u2192 Croconaw \u2192 Feraligatr",
+          "abilities": [
+            "Torrent",
+            "Sheer Force"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 80,
+            "Defense": 70,
+            "Sp. Attack": 44,
+            "Sp. Defense": 55,
+            "Speed": 58
+          },
+          "imagePath": "assets/pokemonImages/159.png"
+        },
+        {
+          "index": 160,
+          "name": "Feraligatr",
+          "type": [
+            "Water"
+          ],
+          "description": "It uses its massive jaws to bite with pressure of over 2 tons. It is a fearsome swimmer.",
+          "evolution": "Totodile \u2192 Croconaw \u2192 Feraligatr",
+          "abilities": [
+            "Torrent",
+            "Sheer Force"
+          ],
+          "baseStats": {
+            "HP": 85,
+            "Attack": 105,
+            "Defense": 100,
+            "Sp. Attack": 79,
+            "Sp. Defense": 83,
+            "Speed": 78
+          },
+          "imagePath": "assets/pokemonImages/160.png"
+        },
+        {
+          "index": 161,
+          "name": "Sentret",
+          "type": [
+            "Normal"
+          ],
+          "description": "It stands on its tail to survey its surroundings. It keeps the nest tidy by brushing it with its tail.",
+          "evolution": "Sentret \u2192 Furret",
+          "abilities": [
+            "Run Away",
+            "Keen Eye"
+          ],
+          "baseStats": {
+            "HP": 35,
+            "Attack": 46,
+            "Defense": 34,
+            "Sp. Attack": 35,
+            "Sp. Defense": 45,
+            "Speed": 20
+          },
+          "imagePath": "assets/pokemonImages/161.png"
+        },
+        {
+          "index": 162,
+          "name": "Furret",
+          "type": [
+            "Normal"
+          ],
+          "description": "It darts through narrow holes with quick, smooth motions. It is very agile and difficult to catch.",
+          "evolution": "Sentret \u2192 Furret",
+          "abilities": [
+            "Run Away",
+            "Keen Eye"
+          ],
+          "baseStats": {
+            "HP": 85,
+            "Attack": 76,
+            "Defense": 64,
+            "Sp. Attack": 45,
+            "Sp. Defense": 55,
+            "Speed": 90
+          },
+          "imagePath": "assets/pokemonImages/162.png"
+        },
+        {
+          "index": 163,
+          "name": "Hoothoot",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "When it spots its prey, it turns its head and stares with both eyes without moving.",
+          "evolution": "Hoothoot \u2192 Noctowl",
+          "abilities": [
+            "Insomnia",
+            "Tinted Lens"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 30,
+            "Defense": 30,
+            "Sp. Attack": 36,
+            "Sp. Defense": 56,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/163.png"
+        },
+        {
+          "index": 164,
+          "name": "Noctowl",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "It silently glides through the night sky to catch its prey. Its eyes can see even in the dark.",
+          "evolution": "Hoothoot \u2192 Noctowl",
+          "abilities": [
+            "Insomnia",
+            "Tinted Lens"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 50,
+            "Defense": 50,
+            "Sp. Attack": 76,
+            "Sp. Defense": 96,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/164.png"
+        },
+        {
+          "index": 165,
+          "name": "Ledyba",
+          "type": [
+            "Bug",
+            "Flying"
+          ],
+          "description": "It communicates using waves of light. When it spots a threat, it flashes red to warn others.",
+          "evolution": "Ledyba \u2192 Ledian",
+          "abilities": [
+            "Swarm",
+            "Early Bird"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 20,
+            "Defense": 30,
+            "Sp. Attack": 40,
+            "Sp. Defense": 80,
+            "Speed": 55
+          },
+          "imagePath": "assets/pokemonImages/165.png"
+        },
+        {
+          "index": 166,
+          "name": "Ledian",
+          "type": [
+            "Bug",
+            "Flying"
+          ],
+          "description": "At night, this Pok\u00e9mon shines a soothing blue light from its four eyes. It is a gentle presence.",
+          "evolution": "Ledyba \u2192 Ledian",
+          "abilities": [
+            "Swarm",
+            "Early Bird"
+          ],
+          "baseStats": {
+            "HP": 55,
+            "Attack": 35,
+            "Defense": 50,
+            "Sp. Attack": 55,
+            "Sp. Defense": 110,
+            "Speed": 85
+          },
+          "imagePath": "assets/pokemonImages/166.png"
+        }
+      ],
+      "Gen3": [
+        {
+          "index": 252,
+          "name": "Treecko",
+          "type": [
+            "Grass"
+          ],
+          "description": "It makes its nest in a giant tree in the forest. It fiercely guards its territory.",
+          "evolution": "Treecko \u2192 Grovyle \u2192 Sceptile",
+          "abilities": [
+            "Overgrow",
+            "Unburden"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 45,
+            "Defense": 35,
+            "Sp. Attack": 65,
+            "Sp. Defense": 55,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/252.png"
+        },
+        {
+          "index": 253,
+          "name": "Grovyle",
+          "type": [
+            "Grass"
+          ],
+          "description": "It is agile on its feet, and it moves in a dance-like way. It attacks with sharp leaves.",
+          "evolution": "Treecko \u2192 Grovyle \u2192 Sceptile",
+          "abilities": [
+            "Overgrow",
+            "Unburden"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 65,
+            "Defense": 45,
+            "Sp. Attack": 85,
+            "Sp. Defense": 65,
+            "Speed": 95
+          },
+          "imagePath": "assets/pokemonImages/253.png"
+        },
+        {
+          "index": 254,
+          "name": "Sceptile",
+          "type": [
+            "Grass"
+          ],
+          "description": "The leaves on its arms can slice even the thickest rope. It is quick and deadly.",
+          "evolution": "Treecko \u2192 Grovyle \u2192 Sceptile",
+          "abilities": [
+            "Overgrow",
+            "Unburden"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 85,
+            "Defense": 65,
+            "Sp. Attack": 105,
+            "Sp. Defense": 85,
+            "Speed": 120
+          },
+          "imagePath": "assets/pokemonImages/254.png"
+        },
+        {
+          "index": 255,
+          "name": "Torchic",
+          "type": [
+            "Fire"
+          ],
+          "description": "It has a flame sac inside its belly that perpetually burns. It is warm to the touch.",
+          "evolution": "Torchic \u2192 Combusken \u2192 Blaziken",
+          "abilities": [
+            "Blaze",
+            "Speed Boost"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 60,
+            "Defense": 40,
+            "Sp. Attack": 70,
+            "Sp. Defense": 50,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/255.png"
+        },
+        {
+          "index": 256,
+          "name": "Combusken",
+          "type": [
+            "Fire",
+            "Fighting"
+          ],
+          "description": "Its body is fiery. It boosts its concentration with sharp cries before battle.",
+          "evolution": "Torchic \u2192 Combusken \u2192 Blaziken",
+          "abilities": [
+            "Blaze",
+            "Speed Boost"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 85,
+            "Defense": 60,
+            "Sp. Attack": 85,
+            "Sp. Defense": 60,
+            "Speed": 55
+          },
+          "imagePath": "assets/pokemonImages/256.png"
+        },
+        {
+          "index": 257,
+          "name": "Blaziken",
+          "type": [
+            "Fire",
+            "Fighting"
+          ],
+          "description": "Flames spout from its wrists, enveloping its knuckles. Its punches scorch foes.",
+          "evolution": "Torchic \u2192 Combusken \u2192 Blaziken",
+          "abilities": [
+            "Blaze",
+            "Speed Boost"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 120,
+            "Defense": 70,
+            "Sp. Attack": 110,
+            "Sp. Defense": 70,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/257.png"
+        },
+        {
+          "index": 258,
+          "name": "Mudkip",
+          "type": [
+            "Water"
+          ],
+          "description": "To alert it, the fin on its head senses the flow of water. It has strength to heft boulders.",
+          "evolution": "Mudkip \u2192 Marshtomp \u2192 Swampert",
+          "abilities": [
+            "Torrent",
+            "Damp"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 70,
+            "Defense": 50,
+            "Sp. Attack": 50,
+            "Sp. Defense": 50,
+            "Speed": 40
+          },
+          "imagePath": "assets/pokemonImages/258.png"
+        },
+        {
+          "index": 259,
+          "name": "Marshtomp",
+          "type": [
+            "Water",
+            "Ground"
+          ],
+          "description": "Its sturdy legs give it sure footing even in mud. It burrows into dirt to sleep.",
+          "evolution": "Mudkip \u2192 Marshtomp \u2192 Swampert",
+          "abilities": [
+            "Torrent",
+            "Damp"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 85,
+            "Defense": 70,
+            "Sp. Attack": 60,
+            "Sp. Defense": 70,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/259.png"
+        },
+        {
+          "index": 260,
+          "name": "Swampert",
+          "type": [
+            "Water",
+            "Ground"
+          ],
+          "description": "It can swim while towing a large ship. It bashes down foes with a swing of its arms.",
+          "evolution": "Mudkip \u2192 Marshtomp \u2192 Swampert",
+          "abilities": [
+            "Torrent",
+            "Damp"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 110,
+            "Defense": 90,
+            "Sp. Attack": 85,
+            "Sp. Defense": 90,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/260.png"
+        },
+        {
+          "index": 261,
+          "name": "Poochyena",
+          "type": [
+            "Dark"
+          ],
+          "description": "It savagely threatens foes with bared fangs. It chases after fleeing targets tenaciously.",
+          "evolution": "Poochyena \u2192 Mightyena",
+          "abilities": [
+            "Run Away",
+            "Quick Feet",
+            "Rattled"
+          ],
+          "baseStats": {
+            "HP": 35,
+            "Attack": 55,
+            "Defense": 35,
+            "Sp. Attack": 30,
+            "Sp. Defense": 30,
+            "Speed": 35
+          },
+          "imagePath": "assets/pokemonImages/261.png"
+        },
+        {
+          "index": 262,
+          "name": "Mightyena",
+          "type": [
+            "Dark"
+          ],
+          "description": "It will always obey the commands of a skilled Trainer. Its behavior arises from living in packs.",
+          "evolution": "Poochyena \u2192 Mightyena",
+          "abilities": [
+            "Intimidate",
+            "Quick Feet",
+            "Moxie"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 90,
+            "Defense": 70,
+            "Sp. Attack": 60,
+            "Sp. Defense": 60,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/262.png"
+        },
+        {
+          "index": 263,
+          "name": "Zigzagoon",
+          "type": [
+            "Normal"
+          ],
+          "description": "It walks in a zigzag fashion. It is good at finding items in the grass and even in the ground.",
+          "evolution": "Zigzagoon \u2192 Linoone",
+          "abilities": [
+            "Pickup",
+            "Gluttony",
+            "Quick Feet"
+          ],
+          "baseStats": {
+            "HP": 38,
+            "Attack": 30,
+            "Defense": 41,
+            "Sp. Attack": 30,
+            "Sp. Defense": 41,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/263.png"
+        },
+        {
+          "index": 264,
+          "name": "Linoone",
+          "type": [
+            "Normal"
+          ],
+          "description": "It charges prey at high speed. Because it can only run straight, it often fails to turn.",
+          "evolution": "Zigzagoon \u2192 Linoone",
+          "abilities": [
+            "Pickup",
+            "Gluttony",
+            "Quick Feet"
+          ],
+          "baseStats": {
+            "HP": 78,
+            "Attack": 70,
+            "Defense": 61,
+            "Sp. Attack": 50,
+            "Sp. Defense": 61,
+            "Speed": 100
+          },
+          "imagePath": "assets/pokemonImages/264.png"
+        },
+        {
+          "index": 265,
+          "name": "Wurmple",
+          "type": [
+            "Bug"
+          ],
+          "description": "It sticks to tree branches and eats leaves. The thread it spits slows its foes.",
+          "evolution": "Wurmple \u2192 Silcoon/Cascoon \u2192 Beautifly/Dustox",
+          "abilities": [
+            "Shield Dust",
+            "Run Away"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 45,
+            "Defense": 35,
+            "Sp. Attack": 20,
+            "Sp. Defense": 30,
+            "Speed": 20
+          },
+          "imagePath": "assets/pokemonImages/265.png"
+        },
+        {
+          "index": 266,
+          "name": "Silcoon",
+          "type": [
+            "Bug"
+          ],
+          "description": "It is encased in a hard shell. It is waiting for its evolution to complete while it hangs from a tree branch.",
+          "evolution": "Wurmple \u2192 Silcoon/Cascoon \u2192 Beautifly/Dustox",
+          "abilities": [
+            "Shed Skin"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 35,
+            "Defense": 55,
+            "Sp. Attack": 25,
+            "Sp. Defense": 25,
+            "Speed": 15
+          },
+          "imagePath": "assets/pokemonImages/266.png"
+        },
+        {
+          "index": 267,
+          "name": "Beautifly",
+          "type": [
+            "Bug",
+            "Flying"
+          ],
+          "description": "It has a long, thin proboscis that it uses to suck nectar from flowers. It flaps its wings at great speed.",
+          "evolution": "Wurmple \u2192 Silcoon/Cascoon \u2192 Beautifly/Dustox",
+          "abilities": [
+            "Swarm",
+            "Rivalry",
+            "Guts"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 70,
+            "Defense": 50,
+            "Sp. Attack": 100,
+            "Sp. Defense": 50,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/267.png"
+        },
+        {
+          "index": 268,
+          "name": "Cascoon",
+          "type": [
+            "Bug"
+          ],
+          "description": "It is encased in a hard shell. It is waiting for its evolution to complete while it hangs from a tree branch.",
+          "evolution": "Wurmple \u2192 Silcoon/Cascoon \u2192 Beautifly/Dustox",
+          "abilities": [
+            "Shed Skin"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 35,
+            "Defense": 55,
+            "Sp. Attack": 25,
+            "Sp. Defense": 25,
+            "Speed": 15
+          },
+          "imagePath": "assets/pokemonImages/268.png"
+        },
+        {
+          "index": 269,
+          "name": "Dustox",
+          "type": [
+            "Bug",
+            "Poison"
+          ],
+          "description": "It has a toxic powder on its wings. It flaps its wings to scatter the powder into the air.",
+          "evolution": "Wurmple \u2192 Silcoon/Cascoon \u2192 Beautifly/Dustox",
+          "abilities": [
+            "Shield Dust",
+            "Compound Eyes",
+            "Damp"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 50,
+            "Defense": 70,
+            "Sp. Attack": 50,
+            "Sp. Defense": 90,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/269.png"
+        }
+      ],
+      "Gen4": [
+        {
+          "index": 387,
+          "name": "Turtwig",
+          "type": [
+            "Grass"
+          ],
+          "description": "Made from soil, the shell on its back hardens when it drinks water. It lives along lakes.",
+          "evolution": "Turtwig \u2192 Grotle \u2192 Torterra",
+          "abilities": [
+            "Overgrow",
+            "Shell Armor"
+          ],
+          "baseStats": {
+            "HP": 55,
+            "Attack": 68,
+            "Defense": 64,
+            "Sp. Attack": 45,
+            "Sp. Defense": 55,
+            "Speed": 31
+          },
+          "imagePath": "assets/pokemonImages/387.png"
+        },
+        {
+          "index": 388,
+          "name": "Grotle",
+          "type": [
+            "Grass"
+          ],
+          "description": "It leaves the forest to sunbathe its treed shell. It lives along water in forests.",
+          "evolution": "Turtwig \u2192 Grotle \u2192 Torterra",
+          "abilities": [
+            "Overgrow",
+            "Shell Armor"
+          ],
+          "baseStats": {
+            "HP": 75,
+            "Attack": 89,
+            "Defense": 85,
+            "Sp. Attack": 55,
+            "Sp. Defense": 65,
+            "Speed": 36
+          },
+          "imagePath": "assets/pokemonImages/388.png"
+        },
+        {
+          "index": 389,
+          "name": "Torterra",
+          "type": [
+            "Grass",
+            "Ground"
+          ],
+          "description": "Some Pok\u00e9mon are born on a Torterra's back and spend their entire life there.",
+          "evolution": "Turtwig \u2192 Grotle \u2192 Torterra",
+          "abilities": [
+            "Overgrow",
+            "Shell Armor"
+          ],
+          "baseStats": {
+            "HP": 95,
+            "Attack": 109,
+            "Defense": 105,
+            "Sp. Attack": 75,
+            "Sp. Defense": 85,
+            "Speed": 56
+          },
+          "imagePath": "assets/pokemonImages/389.png"
+        },
+        {
+          "index": 390,
+          "name": "Chimchar",
+          "type": [
+            "Fire"
+          ],
+          "description": "It agilely scales steep cliffs to live atop craggy mountains. Its fire is put out when it sleeps.",
+          "evolution": "Chimchar \u2192 Monferno \u2192 Infernape",
+          "abilities": [
+            "Blaze",
+            "Iron Fist"
+          ],
+          "baseStats": {
+            "HP": 44,
+            "Attack": 58,
+            "Defense": 44,
+            "Sp. Attack": 58,
+            "Sp. Defense": 44,
+            "Speed": 61
+          },
+          "imagePath": "assets/pokemonImages/390.png"
+        },
+        {
+          "index": 391,
+          "name": "Monferno",
+          "type": [
+            "Fire",
+            "Fighting"
+          ],
+          "description": "It controls the intensity of the fire on its tail to keep its foes at an ideal distance.",
+          "evolution": "Chimchar \u2192 Monferno \u2192 Infernape",
+          "abilities": [
+            "Blaze",
+            "Iron Fist"
+          ],
+          "baseStats": {
+            "HP": 64,
+            "Attack": 78,
+            "Defense": 52,
+            "Sp. Attack": 78,
+            "Sp. Defense": 52,
+            "Speed": 81
+          },
+          "imagePath": "assets/pokemonImages/391.png"
+        },
+        {
+          "index": 392,
+          "name": "Infernape",
+          "type": [
+            "Fire",
+            "Fighting"
+          ],
+          "description": "It uses a special kind of martial arts involving all its limbs. Its fire never goes out.",
+          "evolution": "Chimchar \u2192 Monferno \u2192 Infernape",
+          "abilities": [
+            "Blaze",
+            "Iron Fist"
+          ],
+          "baseStats": {
+            "HP": 76,
+            "Attack": 104,
+            "Defense": 71,
+            "Sp. Attack": 104,
+            "Sp. Defense": 71,
+            "Speed": 108
+          },
+          "imagePath": "assets/pokemonImages/392.png"
+        },
+        {
+          "index": 393,
+          "name": "Piplup",
+          "type": [
+            "Water"
+          ],
+          "description": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+          "evolution": "Piplup \u2192 Prinplup \u2192 Empoleon",
+          "abilities": [
+            "Torrent",
+            "Defiant"
+          ],
+          "baseStats": {
+            "HP": 53,
+            "Attack": 51,
+            "Defense": 53,
+            "Sp. Attack": 61,
+            "Sp. Defense": 56,
+            "Speed": 40
+          },
+          "imagePath": "assets/pokemonImages/393.png"
+        },
+        {
+          "index": 394,
+          "name": "Prinplup",
+          "type": [
+            "Water"
+          ],
+          "description": "It lives alone away from others. Every one believes it is the most important.",
+          "evolution": "Piplup \u2192 Prinplup \u2192 Empoleon",
+          "abilities": [
+            "Torrent",
+            "Defiant"
+          ],
+          "baseStats": {
+            "HP": 64,
+            "Attack": 66,
+            "Defense": 68,
+            "Sp. Attack": 81,
+            "Sp. Defense": 76,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/394.png"
+        },
+        {
+          "index": 395,
+          "name": "Empoleon",
+          "type": [
+            "Water",
+            "Steel"
+          ],
+          "description": "The three horns that extend from its beak attest to its power. The leader has the biggest horns.",
+          "evolution": "Piplup \u2192 Prinplup \u2192 Empoleon",
+          "abilities": [
+            "Torrent",
+            "Defiant"
+          ],
+          "baseStats": {
+            "HP": 84,
+            "Attack": 86,
+            "Defense": 88,
+            "Sp. Attack": 111,
+            "Sp. Defense": 101,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/395.png"
+        },
+        {
+          "index": 396,
+          "name": "Starly",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "A common sight in forests and woods. It flaps its wings at ground level to kick up sand.",
+          "evolution": "Starly \u2192 Staravia \u2192 Staraptor",
+          "abilities": [
+            "Keen Eye",
+            "Tangled Feet",
+            "Big Pecks"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 45,
+            "Defense": 40,
+            "Sp. Attack": 35,
+            "Sp. Defense": 35,
+            "Speed": 56
+          },
+          "imagePath": "assets/pokemonImages/396.png"
+        },
+        {
+          "index": 397,
+          "name": "Staravia",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "Very protective of its territorial area, this Pok\u00e9mon will fiercely peck at any intruder.",
+          "evolution": "Starly \u2192 Staravia \u2192 Staraptor",
+          "abilities": [
+            "Keen Eye",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 55,
+            "Attack": 70,
+            "Defense": 50,
+            "Sp. Attack": 44,
+            "Sp. Defense": 50,
+            "Speed": 71
+          },
+          "imagePath": "assets/pokemonImages/397.png"
+        },
+        {
+          "index": 398,
+          "name": "Staraptor",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "When hunting, it skims the water surface at high speed to pick off prey such as Magikarp.",
+          "evolution": "Starly \u2192 Staravia \u2192 Staraptor",
+          "abilities": [
+            "Keen Eye",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 85,
+            "Attack": 120,
+            "Defense": 70,
+            "Sp. Attack": 50,
+            "Sp. Defense": 60,
+            "Speed": 100
+          },
+          "imagePath": "assets/pokemonImages/398.png"
+        },
+        {
+          "index": 399,
+          "name": "Bidoof",
+          "type": [
+            "Normal"
+          ],
+          "description": "Bidoof's habitat is near water. It loves to gnaw on logs and bark.",
+          "evolution": "Bidoof \u2192 Bibarel",
+          "abilities": [
+            "Simple",
+            "Unaware"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 50,
+            "Defense": 55,
+            "Sp. Attack": 44,
+            "Sp. Defense": 44,
+            "Speed": 31
+          },
+          "imagePath": "assets/pokemonImages/399.png"
+        },
+        {
+          "index": 400,
+          "name": "Bibarel",
+          "type": [
+            "Normal",
+            "Water"
+          ],
+          "description": "It makes its nest by damming streams with bark and mud. It is known as an industrious worker.",
+          "evolution": "Bidoof \u2192 Bibarel",
+          "abilities": [
+            "Simple",
+            "Unaware"
+          ],
+          "baseStats": {
+            "HP": 79,
+            "Attack": 85,
+            "Defense": 60,
+            "Sp. Attack": 55,
+            "Sp. Defense": 60,
+            "Speed": 71
+          },
+          "imagePath": "assets/pokemonImages/400.png"
+        },
+        {
+          "index": 401,
+          "name": "Kricketot",
+          "type": [
+            "Bug"
+          ],
+          "description": "It rubs its hind legs together to create high-frequency sound. The sound is used to communicate.",
+          "evolution": "Kricketot \u2192 Kricketune",
+          "abilities": [
+            "Shed Skin"
+          ],
+          "baseStats": {
+            "HP": 37,
+            "Attack": 25,
+            "Defense": 41,
+            "Sp. Attack": 25,
+            "Sp. Defense": 41,
+            "Speed": 25
+          },
+          "imagePath": "assets/pokemonImages/401.png"
+        },
+        {
+          "index": 402,
+          "name": "Kricketune",
+          "type": [
+            "Bug"
+          ],
+          "description": "It rubs its arms together to create a harsh sound. The sound is used to communicate.",
+          "evolution": "Kricketot \u2192 Kricketune",
+          "abilities": [
+            "Swarm",
+            "Technician"
+          ],
+          "baseStats": {
+            "HP": 77,
+            "Attack": 85,
+            "Defense": 51,
+            "Sp. Attack": 55,
+            "Sp. Defense": 51,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/402.png"
+        }
+      ],
+      "Gen5": [
+        {
+          "index": 494,
+          "name": "Victini",
+          "type": [
+            "Psychic",
+            "Fire"
+          ],
+          "description": "It creates energy with the power of victory. Victini is said to bring victory to its Trainer.",
+          "evolution": "Victini",
+          "abilities": [
+            "Victory Star"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 100,
+            "Defense": 100,
+            "Sp. Attack": 100,
+            "Sp. Defense": 100,
+            "Speed": 100
+          },
+          "imagePath": "assets/pokemonImages/494.png"
+        },
+        {
+          "index": 495,
+          "name": "Snivy",
+          "type": [
+            "Grass"
+          ],
+          "description": "A slender, fast Pok\u00e9mon. It uses its tail to absorb sunlight, then converts it to energy.",
+          "evolution": "Snivy \u2192 Servine \u2192 Serperior",
+          "abilities": [
+            "Overgrow",
+            "Contrary"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 45,
+            "Defense": 55,
+            "Sp. Attack": 45,
+            "Sp. Defense": 55,
+            "Speed": 63
+          },
+          "imagePath": "assets/pokemonImages/495.png"
+        },
+        {
+          "index": 496,
+          "name": "Servine",
+          "type": [
+            "Grass"
+          ],
+          "description": "It is efficient and refined. It nimbly dodges attacks while searching for fresh leaves.",
+          "evolution": "Snivy \u2192 Servine \u2192 Serperior",
+          "abilities": [
+            "Overgrow",
+            "Contrary"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 60,
+            "Defense": 75,
+            "Sp. Attack": 60,
+            "Sp. Defense": 75,
+            "Speed": 83
+          },
+          "imagePath": "assets/pokemonImages/496.png"
+        },
+        {
+          "index": 497,
+          "name": "Serperior",
+          "type": [
+            "Grass"
+          ],
+          "description": "It moves with the grace of a serpent. When it attacks, it strikes like vines of steel.",
+          "evolution": "Snivy \u2192 Servine \u2192 Serperior",
+          "abilities": [
+            "Overgrow",
+            "Contrary"
+          ],
+          "baseStats": {
+            "HP": 75,
+            "Attack": 75,
+            "Defense": 95,
+            "Sp. Attack": 75,
+            "Sp. Defense": 95,
+            "Speed": 113
+          },
+          "imagePath": "assets/pokemonImages/497.png"
+        },
+        {
+          "index": 498,
+          "name": "Tepig",
+          "type": [
+            "Fire"
+          ],
+          "description": "It likes to roast its prey with fireballs. The blaze on its tail burns more strongly as it becomes excited.",
+          "evolution": "Tepig \u2192 Pignite \u2192 Emboar",
+          "abilities": [
+            "Blaze",
+            "Thick Fat"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 63,
+            "Defense": 45,
+            "Sp. Attack": 45,
+            "Sp. Defense": 45,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/498.png"
+        },
+        {
+          "index": 499,
+          "name": "Pignite",
+          "type": [
+            "Fire",
+            "Fighting"
+          ],
+          "description": "It has a strong sense of justice. It uses powerful fire punches to battle.",
+          "evolution": "Tepig \u2192 Pignite \u2192 Emboar",
+          "abilities": [
+            "Blaze",
+            "Thick Fat"
+          ],
+          "baseStats": {
+            "HP": 90,
+            "Attack": 93,
+            "Defense": 55,
+            "Sp. Attack": 70,
+            "Sp. Defense": 55,
+            "Speed": 55
+          },
+          "imagePath": "assets/pokemonImages/499.png"
+        },
+        {
+          "index": 500,
+          "name": "Emboar",
+          "type": [
+            "Fire",
+            "Fighting"
+          ],
+          "description": "A massive, stubborn Pok\u00e9mon. It uses record-breaking fire attacks to scorch its opponents.",
+          "evolution": "Tepig \u2192 Pignite \u2192 Emboar",
+          "abilities": [
+            "Blaze",
+            "Reckless"
+          ],
+          "baseStats": {
+            "HP": 110,
+            "Attack": 123,
+            "Defense": 65,
+            "Sp. Attack": 100,
+            "Sp. Defense": 65,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/500.png"
+        },
+        {
+          "index": 501,
+          "name": "Oshawott",
+          "type": [
+            "Water"
+          ],
+          "description": "The shell on its belly is used as a weapon. It learns proper respect from battle.",
+          "evolution": "Oshawott \u2192 Dewott \u2192 Samurott",
+          "abilities": [
+            "Torrent",
+            "Shell Armor"
+          ],
+          "baseStats": {
+            "HP": 55,
+            "Attack": 55,
+            "Defense": 45,
+            "Sp. Attack": 63,
+            "Sp. Defense": 45,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/501.png"
+        },
+        {
+          "index": 502,
+          "name": "Dewott",
+          "type": [
+            "Water"
+          ],
+          "description": "It sharpens shells for battle. It is strict with its technique and training.",
+          "evolution": "Oshawott \u2192 Dewott \u2192 Samurott",
+          "abilities": [
+            "Torrent",
+            "Shell Armor"
+          ],
+          "baseStats": {
+            "HP": 75,
+            "Attack": 75,
+            "Defense": 60,
+            "Sp. Attack": 83,
+            "Sp. Defense": 60,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/502.png"
+        },
+        {
+          "index": 503,
+          "name": "Samurott",
+          "type": [
+            "Water"
+          ],
+          "description": "Its shell sword is a deadly weapon. It defends its territory with calm precision.",
+          "evolution": "Oshawott \u2192 Dewott \u2192 Samurott",
+          "abilities": [
+            "Torrent",
+            "Shell Armor"
+          ],
+          "baseStats": {
+            "HP": 95,
+            "Attack": 100,
+            "Defense": 85,
+            "Sp. Attack": 108,
+            "Sp. Defense": 70,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/503.png"
+        },
+        {
+          "index": 504,
+          "name": "Patrat",
+          "type": [
+            "Normal"
+          ],
+          "description": "It keeps its nest tidy by brushing with its tail. It always stays alert for danger.",
+          "evolution": "Patrat \u2192 Watchog",
+          "abilities": [
+            "Run Away",
+            "Keen Eye",
+            "Analytic"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 55,
+            "Defense": 39,
+            "Sp. Attack": 35,
+            "Sp. Defense": 39,
+            "Speed": 42
+          },
+          "imagePath": "assets/pokemonImages/504.png"
+        },
+        {
+          "index": 505,
+          "name": "Watchog",
+          "type": [
+            "Normal"
+          ],
+          "description": "It takes turns resting on sentry duty. It can detect movements from more than a mile away.",
+          "evolution": "Patrat \u2192 Watchog",
+          "abilities": [
+            "Illuminate",
+            "Keen Eye",
+            "Analytic"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 85,
+            "Defense": 69,
+            "Sp. Attack": 60,
+            "Sp. Defense": 69,
+            "Speed": 77
+          },
+          "imagePath": "assets/pokemonImages/505.png"
+        },
+        {
+          "index": 506,
+          "name": "Lillipup",
+          "type": [
+            "Normal"
+          ],
+          "description": "It is loyal and obedient to its Trainer. It barks at foes to protect the team.",
+          "evolution": "Lillipup \u2192 Herdier \u2192 Stoutland",
+          "abilities": [
+            "Vital Spirit",
+            "Pickup"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 60,
+            "Defense": 45,
+            "Sp. Attack": 25,
+            "Sp. Defense": 45,
+            "Speed": 55
+          },
+          "imagePath": "assets/pokemonImages/506.png"
+        },
+        {
+          "index": 507,
+          "name": "Herdier",
+          "type": [
+            "Normal"
+          ],
+          "description": "It is discreet and orderly. It keeps watch over the trainer\u2019s belongings without fail.",
+          "evolution": "Lillipup \u2192 Herdier \u2192 Stoutland",
+          "abilities": [
+            "Sand Rush",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 80,
+            "Defense": 65,
+            "Sp. Attack": 35,
+            "Sp. Defense": 65,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/507.png"
+        },
+        {
+          "index": 508,
+          "name": "Stoutland",
+          "type": [
+            "Normal"
+          ],
+          "description": "It is popular with Trainers for its intelligence and its big, thick fur.",
+          "evolution": "Lillipup \u2192 Herdier \u2192 Stoutland",
+          "abilities": [
+            "Sand Rush",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 85,
+            "Attack": 110,
+            "Defense": 90,
+            "Sp. Attack": 45,
+            "Sp. Defense": 90,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/508.png"
+        }
+      ],
+      "Gen6": [
+        {
+          "index": 650,
+          "name": "Chespin",
+          "type": [
+            "Grass"
+          ],
+          "description": "Its spiky shell acts as armor. It can roll into enemies and clash with them.",
+          "evolution": "Chespin \u2192 Quilladin \u2192 Chesnaught",
+          "abilities": [
+            "Overgrow",
+            "Bulletproof"
+          ],
+          "baseStats": {
+            "HP": 56,
+            "Attack": 61,
+            "Defense": 65,
+            "Sp. Attack": 48,
+            "Sp. Defense": 45,
+            "Speed": 38
+          },
+          "imagePath": "assets/pokemonImages/650.png"
+        },
+        {
+          "index": 651,
+          "name": "Quilladin",
+          "type": [
+            "Grass"
+          ],
+          "description": "Its spiky chest protects it from attacks. It charges while rolling to strike its foes.",
+          "evolution": "Chespin \u2192 Quilladin \u2192 Chesnaught",
+          "abilities": [
+            "Overgrow",
+            "Bulletproof"
+          ],
+          "baseStats": {
+            "HP": 61,
+            "Attack": 78,
+            "Defense": 95,
+            "Sp. Attack": 56,
+            "Sp. Defense": 58,
+            "Speed": 57
+          },
+          "imagePath": "assets/pokemonImages/651.png"
+        },
+        {
+          "index": 652,
+          "name": "Chesnaught",
+          "type": [
+            "Grass",
+            "Fighting"
+          ],
+          "description": "It surrounds itself with a barrier of thorns to block incoming attacks.",
+          "evolution": "Chespin \u2192 Quilladin \u2192 Chesnaught",
+          "abilities": [
+            "Overgrow",
+            "Bulletproof"
+          ],
+          "baseStats": {
+            "HP": 88,
+            "Attack": 107,
+            "Defense": 122,
+            "Sp. Attack": 74,
+            "Sp. Defense": 75,
+            "Speed": 64
+          },
+          "imagePath": "assets/pokemonImages/652.png"
+        },
+        {
+          "index": 653,
+          "name": "Fennekin",
+          "type": [
+            "Fire"
+          ],
+          "description": "It stores heat in its fluffy ears. It creates fireballs and spits them when angry.",
+          "evolution": "Fennekin \u2192 Braixen \u2192 Delphox",
+          "abilities": [
+            "Blaze",
+            "Magician"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 45,
+            "Defense": 40,
+            "Sp. Attack": 62,
+            "Sp. Defense": 60,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/653.png"
+        },
+        {
+          "index": 654,
+          "name": "Braixen",
+          "type": [
+            "Fire"
+          ],
+          "description": "It sticks a twig in its tail and ignites it to use as a wand.",
+          "evolution": "Fennekin \u2192 Braixen \u2192 Delphox",
+          "abilities": [
+            "Blaze",
+            "Magician"
+          ],
+          "baseStats": {
+            "HP": 59,
+            "Attack": 59,
+            "Defense": 58,
+            "Sp. Attack": 90,
+            "Sp. Defense": 70,
+            "Speed": 73
+          },
+          "imagePath": "assets/pokemonImages/654.png"
+        },
+        {
+          "index": 655,
+          "name": "Delphox",
+          "type": [
+            "Fire",
+            "Psychic"
+          ],
+          "description": "It can create intense flames and use psychic power to attack from a distance.",
+          "evolution": "Fennekin \u2192 Braixen \u2192 Delphox",
+          "abilities": [
+            "Blaze",
+            "Magician"
+          ],
+          "baseStats": {
+            "HP": 75,
+            "Attack": 69,
+            "Defense": 72,
+            "Sp. Attack": 114,
+            "Sp. Defense": 100,
+            "Speed": 104
+          },
+          "imagePath": "assets/pokemonImages/655.png"
+        },
+        {
+          "index": 656,
+          "name": "Froakie",
+          "type": [
+            "Water"
+          ],
+          "description": "It can create foam bubbles to protect its skin. It uses them as shields in battle.",
+          "evolution": "Froakie \u2192 Frogadier \u2192 Greninja",
+          "abilities": [
+            "Torrent",
+            "Protean"
+          ],
+          "baseStats": {
+            "HP": 41,
+            "Attack": 56,
+            "Defense": 40,
+            "Sp. Attack": 62,
+            "Sp. Defense": 44,
+            "Speed": 71
+          },
+          "imagePath": "assets/pokemonImages/656.png"
+        },
+        {
+          "index": 657,
+          "name": "Frogadier",
+          "type": [
+            "Water"
+          ],
+          "description": "It shrouds itself in bubbles, which reduce the sound of its movements while it stalks prey.",
+          "evolution": "Froakie \u2192 Frogadier \u2192 Greninja",
+          "abilities": [
+            "Torrent",
+            "Protean"
+          ],
+          "baseStats": {
+            "HP": 54,
+            "Attack": 63,
+            "Defense": 52,
+            "Sp. Attack": 83,
+            "Sp. Defense": 56,
+            "Speed": 97
+          },
+          "imagePath": "assets/pokemonImages/657.png"
+        },
+        {
+          "index": 658,
+          "name": "Greninja",
+          "type": [
+            "Water",
+            "Dark"
+          ],
+          "description": "It moves so fast that it appears to disappear. It is skilled at surprise attacks.",
+          "evolution": "Froakie \u2192 Frogadier \u2192 Greninja",
+          "abilities": [
+            "Torrent",
+            "Protean"
+          ],
+          "baseStats": {
+            "HP": 72,
+            "Attack": 95,
+            "Defense": 67,
+            "Sp. Attack": 103,
+            "Sp. Defense": 71,
+            "Speed": 122
+          },
+          "imagePath": "assets/pokemonImages/658.png"
+        },
+        {
+          "index": 661,
+          "name": "Fletchling",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "It naps while perched in high branches. When it sounds its cry, the sound echoes all around.",
+          "evolution": "Fletchling \u2192 Fletchinder \u2192 Talonflame",
+          "abilities": [
+            "Big Pecks",
+            "Gale Wings"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 50,
+            "Defense": 43,
+            "Sp. Attack": 40,
+            "Sp. Defense": 38,
+            "Speed": 62
+          },
+          "imagePath": "assets/pokemonImages/661.png"
+        },
+        {
+          "index": 662,
+          "name": "Fletchinder",
+          "type": [
+            "Fire",
+            "Flying"
+          ],
+          "description": "It leaves fiery contrails behind when it flies. It uses the heat to defeat its foes.",
+          "evolution": "Fletchling \u2192 Fletchinder \u2192 Talonflame",
+          "abilities": [
+            "Flame Body",
+            "Gale Wings"
+          ],
+          "baseStats": {
+            "HP": 62,
+            "Attack": 73,
+            "Defense": 55,
+            "Sp. Attack": 56,
+            "Sp. Defense": 52,
+            "Speed": 84
+          },
+          "imagePath": "assets/pokemonImages/662.png"
+        },
+        {
+          "index": 663,
+          "name": "Talonflame",
+          "type": [
+            "Fire",
+            "Flying"
+          ],
+          "description": "It flies through flame, using its blazing wings to incinerate opponents in seconds.",
+          "evolution": "Fletchling \u2192 Fletchinder \u2192 Talonflame",
+          "abilities": [
+            "Flame Body",
+            "Gale Wings"
+          ],
+          "baseStats": {
+            "HP": 78,
+            "Attack": 81,
+            "Defense": 71,
+            "Sp. Attack": 74,
+            "Sp. Defense": 69,
+            "Speed": 126
+          },
+          "imagePath": "assets/pokemonImages/663.png"
+        },
+        {
+          "index": 664,
+          "name": "Scatterbug",
+          "type": [
+            "Bug"
+          ],
+          "description": "It moves slowly, but it stores enough energy to evolve and become stronger.",
+          "evolution": "Scatterbug \u2192 Spewpa \u2192 Vivillon",
+          "abilities": [
+            "Shield Dust",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 38,
+            "Attack": 35,
+            "Defense": 40,
+            "Sp. Attack": 27,
+            "Sp. Defense": 25,
+            "Speed": 35
+          },
+          "imagePath": "assets/pokemonImages/664.png"
+        },
+        {
+          "index": 665,
+          "name": "Spewpa",
+          "type": [
+            "Bug"
+          ],
+          "description": "It is enclosed in a heavy shell while it develops. Nothing can disturb it while in cocoon form.",
+          "evolution": "Scatterbug \u2192 Spewpa \u2192 Vivillon",
+          "abilities": [
+            "Shed Skin"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 22,
+            "Defense": 60,
+            "Sp. Attack": 27,
+            "Sp. Defense": 30,
+            "Speed": 29
+          },
+          "imagePath": "assets/pokemonImages/665.png"
+        },
+        {
+          "index": 666,
+          "name": "Vivillon",
+          "type": [
+            "Bug",
+            "Flying"
+          ],
+          "description": "Its wings scatter glittering scales that can be used as healing powder in some regions.",
+          "evolution": "Scatterbug \u2192 Spewpa \u2192 Vivillon",
+          "abilities": [
+            "Shield Dust",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 52,
+            "Defense": 50,
+            "Sp. Attack": 90,
+            "Sp. Defense": 50,
+            "Speed": 89
+          },
+          "imagePath": "assets/pokemonImages/666.png"
+        }
+      ],
+      "Gen7": [
+        {
+          "index": 722,
+          "name": "Rowlet",
+          "type": [
+            "Grass",
+            "Flying"
+          ],
+          "description": "It hides silently in trees and glides down on prey. It can rotate its head nearly 180 degrees.",
+          "evolution": "Rowlet \u2192 Dartrix \u2192 Decidueye",
+          "abilities": [
+            "Overgrow",
+            "Long Reach"
+          ],
+          "baseStats": {
+            "HP": 68,
+            "Attack": 55,
+            "Defense": 55,
+            "Sp. Attack": 50,
+            "Sp. Defense": 50,
+            "Speed": 42
+          },
+          "imagePath": "assets/pokemonImages/722.png"
+        },
+        {
+          "index": 723,
+          "name": "Dartrix",
+          "type": [
+            "Grass",
+            "Flying"
+          ],
+          "description": "It preens its leaves into wings and practices graceful flight routines.",
+          "evolution": "Rowlet \u2192 Dartrix \u2192 Decidueye",
+          "abilities": [
+            "Overgrow",
+            "Long Reach"
+          ],
+          "baseStats": {
+            "HP": 78,
+            "Attack": 75,
+            "Defense": 75,
+            "Sp. Attack": 70,
+            "Sp. Defense": 70,
+            "Speed": 52
+          },
+          "imagePath": "assets/pokemonImages/723.png"
+        },
+        {
+          "index": 724,
+          "name": "Decidueye",
+          "type": [
+            "Grass",
+            "Ghost"
+          ],
+          "description": "It fires feather arrows silently and can strike without warning from deep in the forest.",
+          "evolution": "Rowlet \u2192 Dartrix \u2192 Decidueye",
+          "abilities": [
+            "Overgrow",
+            "Long Reach"
+          ],
+          "baseStats": {
+            "HP": 78,
+            "Attack": 107,
+            "Defense": 75,
+            "Sp. Attack": 100,
+            "Sp. Defense": 100,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/724.png"
+        },
+        {
+          "index": 725,
+          "name": "Litten",
+          "type": [
+            "Fire"
+          ],
+          "description": "It hates water and wipes its face with its paws. Its flames are blue at the tip.",
+          "evolution": "Litten \u2192 Torracat \u2192 Incineroar",
+          "abilities": [
+            "Blaze",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 45,
+            "Attack": 65,
+            "Defense": 40,
+            "Sp. Attack": 60,
+            "Sp. Defense": 40,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/725.png"
+        },
+        {
+          "index": 726,
+          "name": "Torracat",
+          "type": [
+            "Fire"
+          ],
+          "description": "It breathes fire hotter than an oven. It uses its tail flame to scare opponents.",
+          "evolution": "Litten \u2192 Torracat \u2192 Incineroar",
+          "abilities": [
+            "Blaze",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 85,
+            "Defense": 50,
+            "Sp. Attack": 80,
+            "Sp. Defense": 50,
+            "Speed": 90
+          },
+          "imagePath": "assets/pokemonImages/726.png"
+        },
+        {
+          "index": 727,
+          "name": "Incineroar",
+          "type": [
+            "Fire",
+            "Dark"
+          ],
+          "description": "It fights like a pro wrestler, taunting foes and delivering powerful fiery blows.",
+          "evolution": "Litten \u2192 Torracat \u2192 Incineroar",
+          "abilities": [
+            "Blaze",
+            "Intimidate"
+          ],
+          "baseStats": {
+            "HP": 95,
+            "Attack": 115,
+            "Defense": 90,
+            "Sp. Attack": 80,
+            "Sp. Defense": 90,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/727.png"
+        },
+        {
+          "index": 728,
+          "name": "Popplio",
+          "type": [
+            "Water"
+          ],
+          "description": "It blows bubbles from its nose that turn into bombs. It is playful and flexible.",
+          "evolution": "Popplio \u2192 Brionne \u2192 Primarina",
+          "abilities": [
+            "Torrent",
+            "Liquid Voice"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 54,
+            "Defense": 54,
+            "Sp. Attack": 66,
+            "Sp. Defense": 56,
+            "Speed": 40
+          },
+          "imagePath": "assets/pokemonImages/728.png"
+        },
+        {
+          "index": 729,
+          "name": "Brionne",
+          "type": [
+            "Water"
+          ],
+          "description": "It practices dancing and uses its bubbles to create performances that delight Trainers.",
+          "evolution": "Popplio \u2192 Brionne \u2192 Primarina",
+          "abilities": [
+            "Torrent",
+            "Liquid Voice"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 69,
+            "Defense": 69,
+            "Sp. Attack": 91,
+            "Sp. Defense": 81,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/729.png"
+        },
+        {
+          "index": 730,
+          "name": "Primarina",
+          "type": [
+            "Water",
+            "Fairy"
+          ],
+          "description": "It sings a beautiful song that can soothe the hearts of others and dazzle its foes.",
+          "evolution": "Popplio \u2192 Brionne \u2192 Primarina",
+          "abilities": [
+            "Torrent",
+            "Liquid Voice"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 74,
+            "Defense": 74,
+            "Sp. Attack": 126,
+            "Sp. Defense": 116,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/730.png"
+        },
+        {
+          "index": 731,
+          "name": "Pikipek",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "It pecks logs to find food and hollow holes. It eats the insects it finds there.",
+          "evolution": "Pikipek \u2192 Trumbeak \u2192 Toucannon",
+          "abilities": [
+            "Keen Eye",
+            "Skill Link"
+          ],
+          "baseStats": {
+            "HP": 35,
+            "Attack": 75,
+            "Defense": 30,
+            "Sp. Attack": 30,
+            "Sp. Defense": 30,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/731.png"
+        },
+        {
+          "index": 732,
+          "name": "Trumbeak",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "It makes a loud sound by striking its beak. It uses the noise to startle foes.",
+          "evolution": "Pikipek \u2192 Trumbeak \u2192 Toucannon",
+          "abilities": [
+            "Keen Eye",
+            "Skill Link"
+          ],
+          "baseStats": {
+            "HP": 55,
+            "Attack": 85,
+            "Defense": 50,
+            "Sp. Attack": 40,
+            "Sp. Defense": 50,
+            "Speed": 75
+          },
+          "imagePath": "assets/pokemonImages/732.png"
+        },
+        {
+          "index": 733,
+          "name": "Toucannon",
+          "type": [
+            "Normal",
+            "Flying"
+          ],
+          "description": "Its beak acts like a cannon. It can fire seeds with tremendous force.",
+          "evolution": "Pikipek \u2192 Trumbeak \u2192 Toucannon",
+          "abilities": [
+            "Keen Eye",
+            "Skill Link"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 120,
+            "Defense": 75,
+            "Sp. Attack": 75,
+            "Sp. Defense": 75,
+            "Speed": 60
+          },
+          "imagePath": "assets/pokemonImages/733.png"
+        },
+        {
+          "index": 734,
+          "name": "Yungoos",
+          "type": [
+            "Normal"
+          ],
+          "description": "It bites anything that moves. It has a short temper and will take the fight to enemies.",
+          "evolution": "Yungoos \u2192 Gumshoos",
+          "abilities": [
+            "Stakeout",
+            "Quick Feet"
+          ],
+          "baseStats": {
+            "HP": 48,
+            "Attack": 70,
+            "Defense": 30,
+            "Sp. Attack": 30,
+            "Sp. Defense": 30,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/734.png"
+        },
+        {
+          "index": 735,
+          "name": "Gumshoos",
+          "type": [
+            "Normal"
+          ],
+          "description": "It vigilantly guards its chosen territory. It can sense anything that moves nearby.",
+          "evolution": "Yungoos \u2192 Gumshoos",
+          "abilities": [
+            "Stakeout",
+            "Quick Feet"
+          ],
+          "baseStats": {
+            "HP": 88,
+            "Attack": 110,
+            "Defense": 60,
+            "Sp. Attack": 55,
+            "Sp. Defense": 60,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/735.png"
+        },
+        {
+          "index": 736,
+          "name": "Grubbin",
+          "type": [
+            "Bug"
+          ],
+          "description": "It eats leaves and hides from foes in thick vines. It stores energy for evolution.",
+          "evolution": "Grubbin \u2192 Charjabug \u2192 Vikavolt",
+          "abilities": [
+            "Swarm",
+            "Battery"
+          ],
+          "baseStats": {
+            "HP": 47,
+            "Attack": 62,
+            "Defense": 45,
+            "Sp. Attack": 55,
+            "Sp. Defense": 45,
+            "Speed": 46
+          },
+          "imagePath": "assets/pokemonImages/736.png"
+        },
+        {
+          "index": 737,
+          "name": "Charjabug",
+          "type": [
+            "Bug",
+            "Electric"
+          ],
+          "description": "It stores electricity in its body. It can discharge the energy in battle.",
+          "evolution": "Grubbin \u2192 Charjabug \u2192 Vikavolt",
+          "abilities": [
+            "Swarm",
+            "Battery"
+          ],
+          "baseStats": {
+            "HP": 57,
+            "Attack": 82,
+            "Defense": 95,
+            "Sp. Attack": 55,
+            "Sp. Defense": 75,
+            "Speed": 36
+          },
+          "imagePath": "assets/pokemonImages/737.png"
+        },
+        {
+          "index": 738,
+          "name": "Vikavolt",
+          "type": [
+            "Bug",
+            "Electric"
+          ],
+          "description": "It fires electrically charged scales from its pincers. It can strike with pinpoint accuracy.",
+          "evolution": "Grubbin \u2192 Charjabug \u2192 Vikavolt",
+          "abilities": [
+            "Swarm",
+            "Battery"
+          ],
+          "baseStats": {
+            "HP": 77,
+            "Attack": 70,
+            "Defense": 90,
+            "Sp. Attack": 145,
+            "Sp. Defense": 75,
+            "Speed": 43
+          },
+          "imagePath": "assets/pokemonImages/738.png"
+        }
+      ],
+      "Gen8": [
+        {
+          "index": 810,
+          "name": "Grookey",
+          "type": [
+            "Grass"
+          ],
+          "description": "It beats its stick against trees and stones, training its muscles and stirring up energy.",
+          "evolution": "Grookey \u2192 Thwackey \u2192 Rillaboom",
+          "abilities": [
+            "Overgrow",
+            "Grassy Surge"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 65,
+            "Defense": 50,
+            "Sp. Attack": 40,
+            "Sp. Defense": 40,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/810.png"
+        },
+        {
+          "index": 811,
+          "name": "Thwackey",
+          "type": [
+            "Grass"
+          ],
+          "description": "It uses the stick in its hands to beat out a rhythm that invigorates its allies.",
+          "evolution": "Grookey \u2192 Thwackey \u2192 Rillaboom",
+          "abilities": [
+            "Overgrow",
+            "Grassy Surge"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 85,
+            "Defense": 70,
+            "Sp. Attack": 55,
+            "Sp. Defense": 60,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/811.png"
+        },
+        {
+          "index": 812,
+          "name": "Rillaboom",
+          "type": [
+            "Grass"
+          ],
+          "description": "It thumps its drum-like logs with its wooden arms. Its rhythm controls the battle.",
+          "evolution": "Grookey \u2192 Thwackey \u2192 Rillaboom",
+          "abilities": [
+            "Overgrow",
+            "Grassy Surge"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 125,
+            "Defense": 90,
+            "Sp. Attack": 60,
+            "Sp. Defense": 70,
+            "Speed": 85
+          },
+          "imagePath": "assets/pokemonImages/812.png"
+        },
+        {
+          "index": 813,
+          "name": "Scorbunny",
+          "type": [
+            "Fire"
+          ],
+          "description": "It loves to run. It leaves scorching footprints that sting an enemy on contact.",
+          "evolution": "Scorbunny \u2192 Raboot \u2192 Cinderace",
+          "abilities": [
+            "Blaze",
+            "Libero"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 71,
+            "Defense": 40,
+            "Sp. Attack": 40,
+            "Sp. Defense": 40,
+            "Speed": 69
+          },
+          "imagePath": "assets/pokemonImages/813.png"
+        },
+        {
+          "index": 814,
+          "name": "Raboot",
+          "type": [
+            "Fire"
+          ],
+          "description": "It trains nonstop by kicking small fireballs. Its legs grow extremely powerful.",
+          "evolution": "Scorbunny \u2192 Raboot \u2192 Cinderace",
+          "abilities": [
+            "Blaze",
+            "Libero"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 86,
+            "Defense": 60,
+            "Sp. Attack": 55,
+            "Sp. Defense": 60,
+            "Speed": 94
+          },
+          "imagePath": "assets/pokemonImages/814.png"
+        },
+        {
+          "index": 815,
+          "name": "Cinderace",
+          "type": [
+            "Fire"
+          ],
+          "description": "Its kicking skill is unmatched. It can strike a ball with blazing speed and accuracy.",
+          "evolution": "Scorbunny \u2192 Raboot \u2192 Cinderace",
+          "abilities": [
+            "Blaze",
+            "Libero"
+          ],
+          "baseStats": {
+            "HP": 80,
+            "Attack": 116,
+            "Defense": 75,
+            "Sp. Attack": 65,
+            "Sp. Defense": 75,
+            "Speed": 119
+          },
+          "imagePath": "assets/pokemonImages/815.png"
+        },
+        {
+          "index": 816,
+          "name": "Sobble",
+          "type": [
+            "Water"
+          ],
+          "description": "It cries the instant it sneezes. The tears it sheds contain a special chemical.",
+          "evolution": "Sobble \u2192 Drizzile \u2192 Inteleon",
+          "abilities": [
+            "Torrent",
+            "Sniper"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 40,
+            "Defense": 40,
+            "Sp. Attack": 70,
+            "Sp. Defense": 40,
+            "Speed": 70
+          },
+          "imagePath": "assets/pokemonImages/816.png"
+        },
+        {
+          "index": 817,
+          "name": "Drizzile",
+          "type": [
+            "Water"
+          ],
+          "description": "It is extremely wary of its surroundings. It can quiet its body and disappear into the mist.",
+          "evolution": "Sobble \u2192 Drizzile \u2192 Inteleon",
+          "abilities": [
+            "Torrent",
+            "Sniper"
+          ],
+          "baseStats": {
+            "HP": 65,
+            "Attack": 60,
+            "Defense": 55,
+            "Sp. Attack": 95,
+            "Sp. Defense": 55,
+            "Speed": 90
+          },
+          "imagePath": "assets/pokemonImages/817.png"
+        },
+        {
+          "index": 818,
+          "name": "Inteleon",
+          "type": [
+            "Water"
+          ],
+          "description": "It fires water from its fingertips with such accuracy, it can pierce a pebble.",
+          "evolution": "Sobble \u2192 Drizzile \u2192 Inteleon",
+          "abilities": [
+            "Torrent",
+            "Sniper"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 85,
+            "Defense": 65,
+            "Sp. Attack": 125,
+            "Sp. Defense": 65,
+            "Speed": 120
+          },
+          "imagePath": "assets/pokemonImages/818.png"
+        },
+        {
+          "index": 819,
+          "name": "Skwovet",
+          "type": [
+            "Normal"
+          ],
+          "description": "It stores berries in its cheeks. It enjoys a quiet life in the forests.",
+          "evolution": "Skwovet \u2192 Greedent",
+          "abilities": [
+            "Cheek Pouch",
+            "Gluttony"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 55,
+            "Defense": 55,
+            "Sp. Attack": 35,
+            "Sp. Defense": 35,
+            "Speed": 25
+          },
+          "imagePath": "assets/pokemonImages/819.png"
+        },
+        {
+          "index": 820,
+          "name": "Greedent",
+          "type": [
+            "Normal"
+          ],
+          "description": "It stuffs its greedy cheeks with berries. Its cheeks are lined with expandable pouches.",
+          "evolution": "Skwovet \u2192 Greedent",
+          "abilities": [
+            "Cheek Pouch",
+            "Gluttony"
+          ],
+          "baseStats": {
+            "HP": 120,
+            "Attack": 95,
+            "Defense": 95,
+            "Sp. Attack": 55,
+            "Sp. Defense": 75,
+            "Speed": 20
+          },
+          "imagePath": "assets/pokemonImages/820.png"
+        },
+        {
+          "index": 821,
+          "name": "Rookidee",
+          "type": [
+            "Flying"
+          ],
+          "description": "A tough little bird. It doesn\u2019t fear any opponent and will fearlessly attack them.",
+          "evolution": "Rookidee \u2192 Corvisquire \u2192 Corviknight",
+          "abilities": [
+            "Keen Eye",
+            "Big Pecks"
+          ],
+          "baseStats": {
+            "HP": 38,
+            "Attack": 47,
+            "Defense": 35,
+            "Sp. Attack": 33,
+            "Sp. Defense": 35,
+            "Speed": 57
+          },
+          "imagePath": "assets/pokemonImages/821.png"
+        },
+        {
+          "index": 822,
+          "name": "Corvisquire",
+          "type": [
+            "Flying"
+          ],
+          "description": "It hones its fighting moves while flying in the mountains. Its body is built for speed.",
+          "evolution": "Rookidee \u2192 Corvisquire \u2192 Corviknight",
+          "abilities": [
+            "Keen Eye",
+            "Big Pecks"
+          ],
+          "baseStats": {
+            "HP": 68,
+            "Attack": 67,
+            "Defense": 55,
+            "Sp. Attack": 43,
+            "Sp. Defense": 55,
+            "Speed": 77
+          },
+          "imagePath": "assets/pokemonImages/822.png"
+        },
+        {
+          "index": 823,
+          "name": "Corviknight",
+          "type": [
+            "Flying",
+            "Steel"
+          ],
+          "description": "A flying taxi service uses this Pok\u00e9mon. It is strong enough to carry people.",
+          "evolution": "Rookidee \u2192 Corvisquire \u2192 Corviknight",
+          "abilities": [
+            "Pressure",
+            "Mirror Armor"
+          ],
+          "baseStats": {
+            "HP": 98,
+            "Attack": 87,
+            "Defense": 105,
+            "Sp. Attack": 53,
+            "Sp. Defense": 85,
+            "Speed": 67
+          },
+          "imagePath": "assets/pokemonImages/823.png"
+        },
+        {
+          "index": 824,
+          "name": "Blipbug",
+          "type": [
+            "Bug"
+          ],
+          "description": "It stores suspected energy in its body. It later evolves into a powerful flying bug.",
+          "evolution": "Blipbug \u2192 Dottler \u2192 Orbeetle",
+          "abilities": [
+            "Swarm",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 25,
+            "Attack": 20,
+            "Defense": 20,
+            "Sp. Attack": 25,
+            "Sp. Defense": 45,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/824.png"
+        },
+        {
+          "index": 825,
+          "name": "Dottler",
+          "type": [
+            "Bug",
+            "Psychic"
+          ],
+          "description": "It is a master of psychic power. It can create a force field to protect itself.",
+          "evolution": "Blipbug \u2192 Dottler \u2192 Orbeetle",
+          "abilities": [
+            "Swarm",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 35,
+            "Defense": 80,
+            "Sp. Attack": 50,
+            "Sp. Defense": 90,
+            "Speed": 30
+          },
+          "imagePath": "assets/pokemonImages/825.png"
+        },
+        {
+          "index": 826,
+          "name": "Orbeetle",
+          "type": [
+            "Bug",
+            "Psychic"
+          ],
+          "description": "It can fly at high speeds and attack with its psychic powers. It is very intelligent.",
+          "evolution": "Blipbug \u2192 Dottler \u2192 Orbeetle",
+          "abilities": [
+            "Swarm",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 45,
+            "Defense": 110,
+            "Sp. Attack": 80,
+            "Sp. Defense": 120,
+            "Speed": 90
+          },
+          "imagePath": "assets/pokemonImages/826.png"
+        }
+      ],
+      "Gen9": [
+        {
+          "index": 906,
+          "name": "Sprigatito",
+          "type": [
+            "Grass"
+          ],
+          "description": "It has a playful nature. It loves to be petted and will rub against people to get attention.",
+          "evolution": "Sprigatito \u2192 Floragato \u2192 Meowscarada",
+          "abilities": [
+            "Overgrow",
+            "Grassy Surge"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 61,
+            "Defense": 54,
+            "Sp. Attack": 45,
+            "Sp. Defense": 45,
+            "Speed": 65
+          },
+          "imagePath": "assets/pokemonImages/906.png"
+        },
+        {
+          "index": 907,
+          "name": "Floragato",
+          "type": [
+            "Grass"
+          ],
+          "description": "It is a curious and playful Pok\u00e9mon. It loves to explore and play in the grass.",
+          "evolution": "Sprigatito \u2192 Floragato \u2192 Meowscarada",
+          "abilities": [
+            "Overgrow",
+            "Grassy Surge"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 79,
+            "Defense": 69,
+            "Sp. Attack": 65,
+            "Sp. Defense": 65,
+            "Speed": 80
+          },
+          "imagePath": "assets/pokemonImages/907.png"
+        },
+        {
+          "index": 908,
+          "name": "Meowscarada",
+          "type": [
+            "Grass",
+            "Dark"
+          ],
+          "description": "It is a master of disguise. It can blend into its surroundings and strike with surprise.",
+          "evolution": "Sprigatito \u2192 Floragato \u2192 Meowscarada",
+          "abilities": [
+            "Overgrow",
+            "Grassy Surge"
+          ],
+          "baseStats": {
+            "HP": 76,
+            "Attack": 110,
+            "Defense": 75,
+            "Sp. Attack": 81,
+            "Sp. Defense": 75,
+            "Speed": 116
+          },
+          "imagePath": "assets/pokemonImages/908.png"
+        },
+        {
+          "index": 909,
+          "name": "Fuecoco",
+          "type": [
+            "Fire"
+          ],
+          "description": "It has a laid-back nature. It loves to eat and is always on the lookout for tasty food.",
+          "evolution": "Fuecoco \u2192 Crocalor \u2192 Skeledirge",
+          "abilities": [
+            "Blaze",
+            "Unaware"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 60,
+            "Defense": 40,
+            "Sp. Attack": 60,
+            "Sp. Defense": 40,
+            "Speed": 44
+          },
+          "imagePath": "assets/pokemonImages/909.png"
+        },
+        {
+          "index": 910,
+          "name": "Crocalor",
+          "type": [
+            "Fire"
+          ],
+          "description": "It has a fiery temperament. It can generate intense heat from its body.",
+          "evolution": "Fuecoco \u2192 Crocalor \u2192 Skeledirge",
+          "abilities": [
+            "Blaze",
+            "Unaware"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 85,
+            "Defense": 70,
+            "Sp. Attack": 85,
+            "Sp. Defense": 70,
+            "Speed": 54
+          },
+          "imagePath": "assets/pokemonImages/910.png"
+        },
+        {
+          "index": 911,
+          "name": "Skeledirge",
+          "type": [
+            "Fire",
+            "Ghost"
+          ],
+          "description": "It is a master of fire magic. It can create powerful flames that burn even in water.",
+          "evolution": "Fuecoco \u2192 Crocalor \u2192 Skeledirge",
+          "abilities": [
+            "Blaze",
+            "Unaware"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 115,
+            "Defense": 80,
+            "Sp. Attack": 135,
+            "Sp. Defense": 80,
+            "Speed": 75
+          },
+          "imagePath": "assets/pokemonImages/911.png"
+        },
+        {
+          "index": 912,
+          "name": "Quaxly",
+          "type": [
+            "Water"
+          ],
+          "description": "It is a tidy Pok\u00e9mon. It keeps its feathers clean and preens itself often.",
+          "evolution": "Quaxly \u2192 Quaxwell \u2192 Quaquaval",
+          "abilities": [
+            "Torrent",
+            "Moxie"
+          ],
+          "baseStats": {
+            "HP": 50,
+            "Attack": 65,
+            "Defense": 50,
+            "Sp. Attack": 45,
+            "Sp. Defense": 50,
+            "Speed": 44
+          },
+          "imagePath": "assets/pokemonImages/912.png"
+        },
+        {
+          "index": 913,
+          "name": "Quaxwell",
+          "type": [
+            "Water"
+          ],
+          "description": "It is a tidy Pok\u00e9mon. It keeps its feathers clean and preens itself often.",
+          "evolution": "Quaxly \u2192 Quaxwell \u2192 Quaquaval",
+          "abilities": [
+            "Torrent",
+            "Moxie"
+          ],
+          "baseStats": {
+            "HP": 70,
+            "Attack": 75,
+            "Defense": 65,
+            "Sp. Attack": 65,
+            "Sp. Defense": 65,
+            "Speed": 59
+          },
+          "imagePath": "assets/pokemonImages/913.png"
+        },
+        {
+          "index": 914,
+          "name": "Quaquaval",
+          "type": [
+            "Water",
+            "Fighting"
+          ],
+          "description": "It is a skilled dancer. It can perform powerful kicks that strike with the force of a tidal wave.",
+          "evolution": "Quaxly \u2192 Quaxwell \u2192 Quaquaval",
+          "abilities": [
+            "Torrent",
+            "Moxie"
+          ],
+          "baseStats": {
+            "HP": 90,
+            "Attack": 95,
+            "Defense": 85,
+            "Sp. Attack": 85,
+            "Sp. Defense": 90,
+            "Speed": 74
+          },
+          "imagePath": "assets/pokemonImages/914.png"
+        },
+        {
+          "index": 915,
+          "name": "Lechonk",
+          "type": [
+            "Normal"
+          ],
+          "description": "It is a gluttonous Pok\u00e9mon. It will eat anything, but it has a particular fondness for berries.",
+          "evolution": null,
+          "abilities": [
+            "Gluttony",
+            "Thick Fat"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 50,
+            "Defense": 50,
+            "Sp. Attack": 50,
+            "Sp. Defense": 50,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/915.png"
+        },
+        {
+          "index": 916,
+          "name": "Oinkologne",
+          "type": [
+            "Normal"
+          ],
+          "description": "It is a gluttonous Pok\u00e9mon. It will eat anything, but it has a particular fondness for berries.",
+          "evolution": null,
+          "abilities": [
+            "Gluttony",
+            "Thick Fat"
+          ],
+          "baseStats": {
+            "HP": 100,
+            "Attack": 50,
+            "Defense": 50,
+            "Sp. Attack": 50,
+            "Sp. Defense": 50,
+            "Speed": 50
+          },
+          "imagePath": "assets/pokemonImages/916.png"
+        },
+        {
+          "index": 917,
+          "name": "Tarountula",
+          "type": [
+            "Bug"
+          ],
+          "description": "It is a timid Pok\u00e9mon. It hides in its web and waits for prey to get caught.",
+          "evolution": "Tarountula \u2192 Spidops",
+          "abilities": [
+            "Swarm",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 40,
+            "Attack": 50,
+            "Defense": 45,
+            "Sp. Attack": 40,
+            "Sp. Defense": 45,
+            "Speed": 35
+          },
+          "imagePath": "assets/pokemonImages/917.png"
+        },
+        {
+          "index": 918,
+          "name": "Spidops",
+          "type": [
+            "Bug",
+            "Steel"
+          ],
+          "description": "It is a skilled weaver. It can create steel threads that are stronger than steel wire.",
+          "evolution": null,
+          "abilities": [
+            "Swarm",
+            "Compound Eyes"
+          ],
+          "baseStats": {
+            "HP": 60,
+            "Attack": 70,
+            "Defense": 65,
+            "Sp. Attack": 50,
+            "Sp. Defense": 65,
+            "Speed": 45
+          },
+          "imagePath": "assets/pokemonImages/918.png"
+        },
+          {
+            "index": 919,
+            "name": "Nymble",
+            "type": [
+              "Bug"
+            ],
+            "description": "It is a nimble Pok\u00e9mon. It can quickly climb trees and walls to escape from predators.",
+            "evolution": "Nymble \u2192 Lokix",
+            "abilities": [
+              "Swarm",
+              "Compound Eyes"
+            ],
+            "baseStats": {
+              "HP": 40,
+              "Attack": 50,
+              "Defense": 45,
+              "Sp. Attack": 40,
+              "Sp. Defense": 45,
+              "Speed": 35
+            },
+            "imagePath": "assets/pokemonImages/919.png"
+          },
+          {
+            "index": 920,
+            "name": "Lokix",
+            "type": [
+              "Bug",
+              "Dark"
+            ],
+            "description": "It is a stealthy Pok\u00e9mon. It can blend into the shadows and strike with surprise.",
+            "evolution": null,
+            "abilities": [
+              "Swarm",
+              "Compound Eyes"
+            ],
+            "baseStats": {
+              "HP": 60,
+              "Attack": 70,
+              "Defense": 65,
+              "Sp. Attack": 50,
+              "Sp. Defense": 65,
+              "Speed": 45
+            },
+            "imagePath": "assets/pokemonImages/920.png"
+          }
+      ]
+    }
+  }
+}

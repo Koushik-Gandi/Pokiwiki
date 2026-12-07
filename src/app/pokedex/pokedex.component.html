@@ -1,0 +1,120 @@
+<div class="container mt-5">
+  <div class="control-row">
+    <div class="search-bar">
+      <label for="searchQuery">Search Pokémon</label>
+      <div class="search-input-row">
+        <input id="searchQuery" type="text" [value]="searchQuery()" (input)="searchQuery.set($any($event.target).value)" placeholder="Search by name, index, or type" />
+        <button class="clear-search-btn" (click)="searchQuery.set('')" [disabled]="!searchQuery().trim()">Clear</button>
+      </div>
+      <div class="search-helper">Search across all generations</div>
+    </div>
+    <div class="dropdown">
+      <label for="cardCount">Select Card Layout:</label>
+      <select id="cardCount" (change)="updateGridColumns($event)">
+        <option value="3">3 Cards</option>
+        <option value="4">4 Cards</option>
+      </select>
+    </div>
+  </div>
+  @if (isLoadingPokemon()) {
+    <div class="loading-state" role="status" aria-live="polite">
+      <span class="loading-spinner" aria-hidden="true"></span>
+      <p>Loading Pokémon data...</p>
+    </div>
+  } @else if (pokemonLoadError()) {
+    <div class="loading-state loading-error" role="alert">
+      <p>{{ pokemonLoadError() }}</p>
+      <button class="loading-retry-btn" (click)="fetchPokemonData()">Try again</button>
+    </div>
+  } @else if (!allPokemonEntries().length) {
+    <div class="loading-state" role="status">No Pokémon data is available.</div>
+  } @else if (!isSearching()) {
+    <div>
+      <div class="generation-tabs">
+        <button class="page-nav" (click)="prevGenerationPage()" [disabled]="generationPage() === 0">←</button>
+        @for (generation of visibleGenerations(); track generation) {
+          <button
+            (click)="switchGeneration(generation)"
+            [class.active]="generation === selectedGeneration()">
+            {{ generation }}
+          </button>
+        }
+        <button class="page-nav" (click)="nextGenerationPage()" [disabled]="generationPage() >= generationPageCount() - 1">→</button>
+      </div>
+      <div class="generation-page-label">Page {{ generationPage() + 1 }} of {{ generationPageCount() }}</div>
+      <div class="pokedex-grid" [ngClass]="gridClass()">
+        @for (pokemon of pokemons(); track pokemon; let i = $index) {
+          <div class="pokedex-card">
+            <div class="card-left">
+              <img [src]="'assets/pokemonImages/' + pokemon.index + '.png'" alt="{{pokemon.name}}" width="90" height="90" loading="lazy" decoding="async" />
+              <h4>{{formatIndex(pokemon.index)}}</h4>
+            </div>
+            <div class="card-summary">
+              <h3>{{pokemon.name}}</h3>
+              <div class="type-list">
+                @for (type of pokemon.type; track type) {
+                  <span [ngClass]="type.toLowerCase()" class="type-badge">{{type | uppercase}}</span>
+                }
+              </div>
+            </div>
+            <div class="card-actions">
+              <a class="more-info-link" (click)="showMoreInfo(pokemon)">More Info</a>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  } @else {
+    <div>
+      <div class="search-results-label">Showing {{ filteredPokemons().length }} result{{ filteredPokemons().length === 1 ? '' : 's' }}</div>
+      <div class="pokedex-grid" [ngClass]="gridClass()">
+        @for (pokemon of filteredPokemons(); track pokemon; let i = $index) {
+          <div class="pokedex-card">
+            <div class="card-left">
+              <img [src]="'assets/pokemonImages/' + pokemon.index + '.png'" alt="{{pokemon.name}}" width="90" height="90" loading="lazy" decoding="async" />
+              <h4>{{formatIndex(pokemon.index)}}</h4>
+            </div>
+            <div class="card-summary">
+              <h3>{{pokemon.name}}</h3>
+              <div class="type-list">
+                @for (type of pokemon.type; track type) {
+                  <span [ngClass]="type.toLowerCase()" class="type-badge">{{type | uppercase}}</span>
+                }
+              </div>
+            </div>
+            <div class="card-actions">
+              <a class="more-info-link" (click)="showMoreInfo(pokemon)">More Info</a>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  }
+  @if (isLoadingDetails() || detailLoadError()) {
+    <div class="detail-loading-backdrop" animate.enter="detail-backdrop-enter" animate.leave="detail-backdrop-leave">
+      <div class="detail-loading-dialog" animate.enter="detail-modal-enter" animate.leave="detail-modal-leave" role="dialog" aria-modal="true" aria-live="polite">
+        @if (isLoadingDetails()) {
+          <div class="loading-state" role="status">
+            <span class="loading-spinner" aria-hidden="true"></span>
+            <p>Loading details for {{ detailPokemon()?.name }}...</p>
+          </div>
+        } @else {
+          <div class="loading-state loading-error" role="alert">
+            <p>{{ detailLoadError() }}</p>
+            <div class="detail-loading-actions">
+              <button class="loading-retry-btn" (click)="retryDetails()">Try again</button>
+              <button class="loading-close-btn" (click)="closeInfo()">Close</button>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  }
+  <app-pokemon-detail-popup
+    [pokemonDetail]="selectedPokemon()"
+    (close)="closeInfo()"
+  ></app-pokemon-detail-popup>
+  @if (showScrollToTop) {
+    <button class="scroll-to-top" (click)="scrollToTop()">&#8593;</button>
+  }
+</div>

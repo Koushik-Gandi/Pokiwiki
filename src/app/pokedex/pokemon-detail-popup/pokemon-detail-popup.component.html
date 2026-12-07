@@ -1,0 +1,52 @@
+@if (pokemonDetail) {
+  <div class="detail-modal-backdrop" animate.enter="detail-backdrop-enter" animate.leave="detail-backdrop-leave" (click)="onClose()">
+    <div class="detail-modal" animate.enter="detail-modal-enter" animate.leave="detail-modal-leave" (click)="$event.stopPropagation()">
+      <div class="detail-modal-header">
+        <div>
+          <h2>{{ pokemonDetail?.name }}</h2>
+          <p class="detail-index">{{ formatIndex(pokemonDetail?.index) }}</p>
+          <div class="detail-types">
+            @for (type of pokemonDetail?.type; track type) {
+              <span [ngClass]="type.toLowerCase()" class="type-badge">{{ type | uppercase }}</span>
+            }
+          </div>
+        </div>
+        <button class="close-detail-btn" (click)="onClose()">Close</button>
+      </div>
+      <div class="detail-modal-body">
+        <div class="detail-image">
+          <img [src]="'assets/pokemonImages/' + pokemonDetail?.index + '.png'" [alt]="pokemonDetail?.name" width="260" height="260" decoding="async" />
+        </div>
+        <div class="detail-properties">
+          <p><strong>Evolution:</strong> {{ pokemonDetail?.evolution }}</p>
+          <p><strong>Description:</strong> {{ pokemonDetail?.description }}</p>
+          <div class="detail-extra">
+            @if (pokemonDetail?.abilities?.length) {
+              <div class="detail-abilities">
+                <p><strong>Abilities:</strong></p>
+                <ul>
+                  @for (ability of pokemonDetail?.abilities; track ability) {
+                    <li>{{ ability }}</li>
+                  }
+                </ul>
+              </div>
+            }
+            @if (pokemonDetail?.baseStats) {
+              <div class="detail-stats">
+                <p><strong>Base Stats:</strong></p>
+                <div class="stats-grid">
+                  @for (stat of pokemonDetail?.baseStats | keyvalue; track stat) {
+                    <div class="stat-row">
+                      <span class="stat-key">{{ stat.key }}</span>
+                      <span class="stat-value">{{ stat.value }}</span>
+                    </div>
+                  }
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+}
